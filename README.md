@@ -79,13 +79,15 @@ Select one Hummingbird → **Behavior Parameters → Behavior Type = Heuristic O
 Set **Behavior Type** back to **Default** before training.
 
 ### 3. Python training environment (Windows, PowerShell)
+The virtual environment is created in a short folder outside the repository, because TensorFlow's deep file paths combined with this repository's long name exceed the Windows 260-character path limit.
 ```powershell
-py -3.7 -m venv venv
-.\venv\Scripts\Activate.ps1
+py -3.7 -m venv D:\venvs\fyp37
+D:\venvs\fyp37\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 mlagents-learn --help
 ```
+Tested with Python 3.7.9, `mlagents` 0.16.1 and TensorFlow 2.11.0.
 
 ### 4. Train (PPO baseline — Condition 1)
 ```powershell
