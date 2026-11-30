@@ -26,3 +26,10 @@ __pycache__/
 venv/
 wandb/
 results/
+
+# ML-Agents 0.16 training output: keep the exported .nn model and the
+# summaries (csv, TensorBoard events, timers); ignore large checkpoints
+models/**/checkpoint
+models/**/*.ckpt.*
+models/**/raw_graph_def.pb
+models/**/frozen_graph_def.pb
