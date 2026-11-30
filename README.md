@@ -22,6 +22,19 @@ This establishes a six-condition experimental matrix in the **Hummingbirds** env
 
 ---
 
+## Hummingbirds Environment
+| Element | Setting |
+| :--- | :--- |
+| **Agent** | `HummingbirdAgent` (behavior name `Hummingbird`) |
+| **Observations** | 10 vector observations (orientation, direction and distance to the nearest flower, beak alignment) + ray-perception sensors |
+| **Actions** | 5 continuous actions: move x / y / z, pitch, yaw |
+| **Extrinsic reward** | +0.01 per nectar sip (+ up to 0.02 for facing the flower); −0.5 for hitting the boundary |
+| **Episode length** | 5,000 steps (training mode) |
+| **Training scene** | `Assets/Hummingbird/Scenes/Training.unity` — 8 floating islands, 8 agents training in parallel |
+| **Game scene** | `Assets/Hummingbird/Scenes/FlowerIsland.unity` — player vs. trained agent (not used for training) |
+
+---
+
 ## Evaluation Metrics
 - **Extrinsic Cumulative Return (Primary Metric):** Performance and reward obtained directly from the game task.
 - **Task Progress:** Domain-specific completion and milestone metrics.
@@ -39,16 +52,68 @@ This establishes a six-condition experimental matrix in the **Hummingbirds** env
 ---
 
 ## Tools & Technologies
-- **Game Engine & Environment:** Unity, C#
-- **Reinforcement Learning Framework:** Unity ML-Agents, Python, PyTorch
-- **Experiment Tracking & Analysis:** Weights & Biases (W&B)
-- **Version Control:** Git & GitHub
+| Layer | Version |
+| :--- | :--- |
+| **Game engine** | Unity 2019.3.15f1, Universal Render Pipeline 7.3.1, C# |
+| **RL framework** | Unity ML-Agents package 1.0.2-preview; Python trainer `mlagents` / `mlagents-envs` 0.16.1 |
+| **Python** | Python 3.7 (required by `mlagents` 0.16.1) in a separate virtual environment |
+| **Experiment tracking** | TensorBoard, Weights & Biases (W&B) |
+| **Version control** | Git & GitHub (feature branches → Pull Requests into `main`) |
+
+---
+
+## Getting Started
+
+### 1. Open the Unity project
+Open the repository folder in **Unity Hub** with **Unity 2019.3.15f1**, then open `Assets/Hummingbird/Scenes/Training.unity`.
+
+### 2. Keyboard test (optional)
+Select one Hummingbird → **Behavior Parameters → Behavior Type = Heuristic Only** → press **Play**.
+
+| Key | Action | Key | Action |
+| :---: | :--- | :---: | :--- |
+| W / S | Forward / backward | ↑ / ↓ | Pitch up / down |
+| A / D | Left / right | ← / → | Turn left / right |
+| E / C | Up / down | | |
+
+Set **Behavior Type** back to **Default** before training.
+
+### 3. Python training environment (Windows, PowerShell)
+```powershell
+py -3.7 -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+mlagents-learn --help
+```
+
+### 4. Train (PPO baseline — Condition 1)
+```powershell
+mlagents-learn config/trainer_config.yaml --run-id=ppo_baseline_s1 --seed=1
+```
+When prompted, press **Play** in the Unity Editor. Training output is written to `results/<run-id>/` (not committed to Git).
+
+### 5. Monitor training
+```powershell
+tensorboard --logdir results
+```
+Open http://localhost:6006 to view the cumulative reward and other training curves.
 
 ---
 
 ## Project Timeline
-- **Total Duration:** 8 Months (M1 – M8)
-- **Current Stage:** Environment Setup — Hummingbirds Unity ML-Agents Game Environment (M1 – M2.5)
+- **Total Duration:** 8 Months (M1 – M8), 16 two-week milestones (FN-01 – FN-16), starting 7 October 2026
+- **Semester 7 (ends 25 December 2026):** FN-01 – FN-06 — environment setup, PPO and SAC baselines, Curiosity
+- **Semester 8:** FN-07 – FN-16 — RND, full six-condition matrix, second game, analysis, report and defense
+
+| Milestone | Description | Status |
+| :--- | :--- | :---: |
+| FN-01 | Project initialization, development environment & version control | ✅ Done |
+| FN-02 | Hummingbirds 3D flight arena & flower setup | ✅ Done |
+| FN-03 | Agent observations, continuous actions & keyboard testing | 🟡 In progress |
+| FN-04 | Python bridge connection & first PPO baseline training run | 🟡 In progress |
+| FN-05 | SAC baseline & side-by-side comparison | ⏳ Planned |
+| FN-06 | Intrinsic Curiosity Module (ICM) integration & tuning | ⏳ Planned |
 
 ---
 
@@ -62,15 +127,29 @@ This establishes a six-condition experimental matrix in the **Hummingbirds** env
 
 ## Repository Structure
 ```
-unity-rl-exploration-ppo-sac/
+Agent-Based-Game-Analysis-in-Unity-Based-Upon-Curiosity-and-RND-Exploration-Using-PPO-and-SAC/
 ├── README.md
-├── requirements.txt      # Python dependencies (mlagents==0.16.1)
-├── docs/                 # Proposal documents, slides, time plan
-│   ├── proposal_details.docx
-│   ├── proposal_presentation.pptx
-│   └── updated_fyp_proposal.docx
-├── Packages/             # Unity package dependencies & ML-Agents
-│   └── manifest.json
-├── ProjectSettings/      # Unity physics, tag, input, and editor settings
+├── requirements.txt            # Python dependencies (mlagents==0.16.1)
+├── config/
+│   └── trainer_config.yaml     # PPO baseline training configuration (Condition 1)
+├── Assets/
+│   ├── Hummingbird/
+│   │   ├── Scripts/            # HummingbirdAgent, Flower, FlowerArea, GameManager, UIController
+│   │   ├── Prefabs/            # Hummingbird agent, FloatingIsland, flowers, obstacles, UI
+│   │   ├── Scenes/             # Training.unity (8 parallel areas), FlowerIsland.unity (game)
+│   │   ├── Meshes/ Materials/ Textures/
+│   │   └── NNModels/           # Pre-trained reference model (not a project result)
+│   ├── Scripts/                # SimpleCameraController
+│   ├── Settings/ Presets/      # Universal Render Pipeline settings and import presets
+│   └── TextMesh Pro/           # UI text resources
+├── docs/                       # Proposal, presentation, meeting logs, course README
+├── img/                        # Images used in documentation
+├── Packages/                   # Unity package dependencies & ML-Agents
+├── ProjectSettings/            # Unity physics, tag, input, and editor settings
 └── .gitignore
 ```
+
+---
+
+## Acknowledgements
+The Hummingbirds training environment is based on the Unity Learn course **"ML-Agents: Hummingbirds"** by Adam Kelly (Immersive Limit). The original course notes are kept in [`docs/Hummingbird_Course_README.md`](docs/Hummingbird_Course_README.md). The pre-trained model in `Assets/Hummingbird/NNModels/` is kept for reference only; all results reported in this project come from agents trained in this repository.
