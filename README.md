@@ -93,11 +93,15 @@ Tested with Python 3.7.9, `mlagents` 0.16.1 and TensorFlow 2.11.0.
 ```powershell
 mlagents-learn config/trainer_config.yaml --run-id=ppo_baseline_s1 --seed=1
 ```
-When prompted, press **Play** in the Unity Editor. Training output is written to `results/<run-id>/` (not committed to Git).
+When prompted, press **Play** in the Unity Editor. With `mlagents` 0.16.1, training output is written to:
+- `models/<run-id>/` — trained model (`Hummingbird.nn`) and checkpoints
+- `summaries/` — TensorBoard event files, per-run statistics (`.csv`) and timers
+
+The exported `.nn` model and the summary files are kept in Git as results; large checkpoint files are excluded by `.gitignore`.
 
 ### 5. Monitor training
 ```powershell
-tensorboard --logdir results
+tensorboard --logdir summaries
 ```
 Open http://localhost:6006 to view the cumulative reward and other training curves.
 
