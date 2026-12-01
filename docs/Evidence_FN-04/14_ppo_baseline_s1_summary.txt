@@ -1,0 +1,25 @@
+PPO baseline (Condition 1), run ppo_baseline_s1, seed 1
+Config: config/trainer_config.yaml (Hummingbird: batch 2048, buffer 20480, hidden 256, time_horizon 128, max_steps 5e6, extrinsic only)
+Environment: Training.unity in Unity Editor (8 FloatingIslands), mlagents 0.16.1, TensorFlow 2.11.0, Python 3.7.9
+Started 2026-12-01 01:46:51, connected 01:48:15, finished 06:59:12 (exit code 0)
+Total training time: 18717 s = 5.20 h
+Average speed: 37.4 s per 10k steps (median 35.5 s)
+First non-zero mean reward at step 170000; >=10 at 740000; >=30 at 1080000
+Max mean reward (per 10k summary): 50.784 at step 3690000
+Mean reward over last 500k steps: 39.97 (std across summaries 4.48)
+Exported model: models/ppo_baseline_s1/Hummingbird.nn
+
+Checkpoints:
+    10000       145 s  reward   0.000  (std 0.000)
+   100000       618 s  reward   0.000  (std 0.000)
+   250000      1332 s  reward   0.000  (std 0.000)
+   500000      2219 s  reward   0.363  (std 0.960)
+  1000000      4031 s  reward  25.188  (std 8.504)
+  1500000      5785 s  reward  35.348  (std 3.995)
+  2000000      7518 s  reward  38.539  (std 7.398)
+  2500000      9253 s  reward  43.492  (std 7.656)
+  3000000     10939 s  reward  36.894  (std 11.353)
+  3500000     12629 s  reward  43.959  (std 8.149)
+  4000000     14530 s  reward  42.215  (std 12.062)
+  4500000     16601 s  reward  38.971  (std 18.743)
+  5000000     18717 s  reward  38.325  (std 14.711)

@@ -1,0 +1,6 @@
+Steps,Policy/Entropy,Policy/Extrinsic Value Estimate,Environment/Episode Length,Environment/Cumulative Reward,Policy/Extrinsic Reward,Is Training
+10000,1.4189383,-0.052593667,999.0,0.0,0.0,1.0
+20000,1.4189383,-0.030596841,999.0,0.0,0.0,1.0
+30000,1.417466,-0.048518844,999.0,0.0,0.0,1.0
+40000,1.4172962,-0.03631055,999.0,0.0,0.0,1.0
+50000,1.4172487,-0.01653838,999.0,0.0,0.0,1.0

@@ -1,0 +1,67 @@
+START 00:49:55
+=== attempt 1 00:49:55
+2026-12-01 00:50:06 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-01 00:50:37 INFO [environment.py:111] Connected to Unity environment with package version 1.0.2-preview and communication version 1.0.0
+2026-12-01 00:50:37 INFO [environment.py:342] Connected new brain:
+Hummingbird?team=0
+2026-12-01 00:50:37 INFO [stats.py:130] Hyperparameters for behavior name ppo_test_01_Hummingbird: 
+	trainer:	ppo
+	batch_size:	2048
+	beta:	0.005
+	buffer_size:	20480
+	epsilon:	0.2
+	hidden_units:	256
+	lambd:	0.95
+	learning_rate:	0.0003
+	learning_rate_schedule:	linear
+	max_steps:	5.0e4
+	memory_size:	128
+	normalize:	False
+	num_epoch:	3
+	num_layers:	2
+	time_horizon:	128
+	sequence_length:	64
+	summary_freq:	10000
+	use_recurrent:	False
+	vis_encode_type:	simple
+	reward_signals:	
+	  extrinsic:	
+	    strength:	1.0
+	    gamma:	0.99
+	summary_path:	ppo_test_01_Hummingbird
+	model_path:	./models/ppo_test_01/Hummingbird
+	keep_checkpoints:	5
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:274: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=tf.initializers.variance_scaling(1.0),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:118: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  reuse=tf.AUTO_REUSE,
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:638: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  value = tf.layers.dense(hidden_input, 1, name="{}_value".format(name))
+2026-12-01 00:55:54 INFO [stats.py:111] ppo_test_01_Hummingbird: Step: 10000. Time Elapsed: 351.825 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-01 01:00:37 INFO [stats.py:111] ppo_test_01_Hummingbird: Step: 20000. Time Elapsed: 635.232 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-01 01:04:15 INFO [stats.py:111] ppo_test_01_Hummingbird: Step: 30000. Time Elapsed: 852.714 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-01 01:04:46 INFO [stats.py:111] ppo_test_01_Hummingbird: Step: 40000. Time Elapsed: 883.695 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-01 01:05:21 INFO [stats.py:111] ppo_test_01_Hummingbird: Step: 50000. Time Elapsed: 919.419 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-01 01:05:22 INFO [trainer_controller.py:112] Saved Model
+2026-12-01 01:05:22 INFO [model_serialization.py:221] List of nodes to export for brain :Hummingbird?team=0
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	is_continuous_control
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	version_number
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	memory_size
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	action_output_shape
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	action
+2026-12-01 01:05:22 INFO [model_serialization.py:223] 	action_probs
+2026-12-01 01:05:22 INFO [model_serialization.py:76] Exported ./models/ppo_test_01/Hummingbird.nn file
+	Unity Technologies
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+Converting ./models/ppo_test_01/Hummingbird/frozen_graph_def.pb to ./models/ppo_test_01/Hummingbird.nn
+IGNORED: Shape unknown layer
+IGNORED: StopGradient unknown layer
+GLOBALS: 'is_continuous_control', 'version_number', 'memory_size', 'action_output_shape'
+IN: 'vector_observation': [-1, 1, 1, 46] => 'policy/main_graph_0/hidden_0/BiasAdd'
+OUT: 'action', 'action_probs'
+DONE: wrote ./models/ppo_test_01/Hummingbird.nn file.
+=== finished rc=0 01:05:24
