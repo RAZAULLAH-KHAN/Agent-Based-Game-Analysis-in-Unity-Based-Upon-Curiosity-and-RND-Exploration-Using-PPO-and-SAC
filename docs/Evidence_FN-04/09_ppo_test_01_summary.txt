@@ -1,0 +1,31 @@
+FN-04 - First PPO baseline test run (ppo_test_01) - 1 December 2026
+=====================================================================
+Project : Agent-Based Game Analysis in Unity (Curiosity & RND, PPO & SAC)
+Scene   : Assets/Hummingbird/Scenes/Training.unity (8 parallel training areas)
+Trainer : mlagents 0.16.1 (Python 3.7.9, TensorFlow 2.11.0), Unity 2019.3.15f1 Editor
+Config  : config/trainer_config.yaml (PPO, extrinsic reward only = Condition 1),
+          max_steps reduced to 50,000 for this connection test only
+Command : mlagents-learn <config> --run-id=ppo_test_01 --seed=1
+
+Result
+------
+- Unity <-> Python connection: WORKING (behavior "Hummingbird" registered)
+- 50,000 steps completed, trainer finished normally (exit code 0)
+- Model exported: models/ppo_test_01/Hummingbird.nn
+- Logs: summaries/ppo_test_01_Hummingbird (TensorBoard), .csv, timers.json
+
+Steps   Time elapsed   Episode length   Cumulative reward   Value estimate
+10000      351.8 s          999               0.000             -0.053
+20000      635.2 s          999               0.000             -0.031
+30000      852.7 s          999               0.000             -0.049
+40000      883.7 s          999               0.000             -0.036
+50000      919.4 s          999               0.000             -0.017
+
+Notes
+-----
+- Reward 0 is expected this early: the agents still act randomly and have not
+  yet learned to reach nectar. 50k steps is only a pipeline test; learning is
+  expected over the full 5,000,000-step budget.
+- Speed varied: 217-283 s per 10k steps early, 31-36 s per 10k steps later.
+  Full 5M-step run estimate: about 4.5 h (fast rate) to 39 h (slow rate).
+  A standalone training build (no graphics) is planned to keep the speed high.
