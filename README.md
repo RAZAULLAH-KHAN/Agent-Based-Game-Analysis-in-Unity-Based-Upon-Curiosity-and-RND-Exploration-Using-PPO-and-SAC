@@ -109,16 +109,19 @@ Open http://localhost:6006 to view the cumulative reward and other training curv
 
 ## Training Results — Condition 1 (PPO Baseline)
 
-### Seed 1 (`ppo_baseline_s1`) — Completed (1 Dec 2026)
-- **Command:** `mlagents-learn config/trainer_config.yaml --run-id=ppo_baseline_s1 --seed=1`
-- **Steps & Duration:** 5,000,000 steps completed normally (`exit code 0`), 01:46:51 – 06:59:12 (**5.20 h / 18,717 s**; avg **37.4 s** per 10k steps)
-- **Reward Progression:** Started at `0.000`, reached first non-zero mean reward at step `170,000`, `>= 10` at `740,000`, `>= 30` at `1,080,000`, peaked at **50.784** (step `3,690,000`), and averaged **39.97** (`std 4.48`) over the last 500k steps (`38.325` at step `5,000,000`) — confirming the agents learned to locate flowers and drink nectar.
-- **Artifacts:**
-  - Trained model: [`models/ppo_baseline_s1/Hummingbird.nn`](models/ppo_baseline_s1/Hummingbird.nn)
-  - Logs & metrics: [`summaries/ppo_baseline_s1_Hummingbird.csv`](summaries/ppo_baseline_s1_Hummingbird.csv), `summaries/ppo_baseline_s1_Hummingbird/`, [`summaries/ppo_baseline_s1_timers.json`](summaries/ppo_baseline_s1_timers.json)
-  - Evidence (logs, stats, graphs, screenshots & summary): [`docs/Evidence_FN-04/`](docs/Evidence_FN-04/)
+**3-Seed Summary (`5,000,000` steps each):** PPO baseline achieved **38.54 ± 1.56** mean cumulative reward across 3 random seeds (mean over last 500k steps per seed), confirming consistent nectar-foraging behavior across independent runs.
 
-![PPO Baseline Seed 1 Training Curves](docs/Evidence_FN-04/12_ppo_baseline_s1_training_curves.png)
+| Run ID | Seed | Steps | Training Time | Mean Reward (Last 500k) | Peak 10k Mean | Model | Report |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| `ppo_baseline_s1` | 1 | 5,000,000 | 5.20 h (18,717 s) | 39.97 ± 4.48 | 50.784 | [`Hummingbird.nn`](models/ppo_baseline_s1/Hummingbird.nn) | [Seed 1 Report](docs/Training_Reports/PPO_Baseline_Seed1_Training_Report.pdf) |
+| `ppo_baseline_s2` | 2 | 5,000,000 | 8.39 h (30,211 s) | 36.89 ± 3.96 | 46.724 | [`Hummingbird.nn`](models/ppo_baseline_s2/Hummingbird.nn) | [Seed 2 Report](docs/Training_Reports/PPO_Baseline_Seed2_Training_Report.pdf) |
+| `ppo_baseline_s3` | 3 | 5,000,000 | 10.25 h (36,912 s, 3 parts) | 38.77 ± 4.77 | 48.312 | [`Hummingbird.nn`](models/ppo_baseline_s3/Hummingbird.nn) | [Seed 3 Report](docs/Training_Reports/PPO_Baseline_Seed3_Training_Report.pdf) |
+| **Aggregate (3 seeds)** | 1–3 | 5M each | — | **38.54 ± 1.56** | — | — | [3-Seed Summary](docs/Evidence_FN-04/27_ppo_baseline_3_seeds_summary.txt) |
+
+- **Logs & Metrics:** Per-run CSVs, TensorBoard events, and timers in [`summaries/`](summaries/)
+- **Full Evidence Pack (logs, stats, curves, comparisons & screenshots):** [`docs/Evidence_FN-04/`](docs/Evidence_FN-04/)
+
+![PPO Baseline 3-Seed Mean and Std Reward](docs/Evidence_FN-04/26_ppo_baseline_3_seeds_mean_std.png)
 
 ---
 
@@ -132,7 +135,7 @@ Open http://localhost:6006 to view the cumulative reward and other training curv
 | FN-01 | Project initialization, development environment & version control | ✅ Done |
 | FN-02 | Hummingbirds 3D flight arena & flower setup | ✅ Done |
 | FN-03 | Agent observations, continuous actions & keyboard testing | 🟡 In progress |
-| FN-04 | Python bridge connection & first PPO baseline training run | ✅ Done |
+| FN-04 | Python bridge connection & first PPO baseline training run (PPO baseline **38.54 ± 1.56** over 3 seeds) | ✅ Done |
 | FN-05 | SAC baseline & side-by-side comparison | ⏳ Planned |
 | FN-06 | Intrinsic Curiosity Module (ICM) integration & tuning | ⏳ Planned |
 
@@ -163,9 +166,9 @@ Agent-Based-Game-Analysis-in-Unity-Based-Upon-Curiosity-and-RND-Exploration-Usin
 │   ├── Scripts/                # SimpleCameraController
 │   ├── Settings/ Presets/      # Universal Render Pipeline settings and import presets
 │   └── TextMesh Pro/           # UI text resources
-├── docs/                       # Proposal, presentation, meeting logs, evidence (FN-04), course README
+├── docs/                       # Proposal, presentation, meeting logs, training reports, evidence (FN-04), course README
 ├── img/                        # Images used in documentation
-├── models/                     # Exported trained .nn models (e.g. ppo_baseline_s1/Hummingbird.nn)
+├── models/                     # Exported trained .nn models (ppo_baseline_s1/s2/s3/Hummingbird.nn)
 ├── summaries/                  # TensorBoard events, CSV training stats, and timers
 ├── Packages/                   # Unity package dependencies & ML-Agents
 ├── ProjectSettings/            # Unity physics, tag, input, and editor settings
