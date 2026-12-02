@@ -1,0 +1,3 @@
+PPO baseline (Condition 1) - 3 seeds
+Mean reward over last 500k steps per seed: seed 1 39.97, seed 2 36.89, seed 3 38.77
+Across seeds: mean 38.54, std 1.56

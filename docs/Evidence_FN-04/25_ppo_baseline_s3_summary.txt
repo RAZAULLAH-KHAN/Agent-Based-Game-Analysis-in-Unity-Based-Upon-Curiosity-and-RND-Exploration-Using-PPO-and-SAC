@@ -1,0 +1,28 @@
+PPO baseline (Condition 1), run ppo_baseline_s3, seed 3
+Config: config/trainer_config.yaml (Hummingbird: batch 2048, buffer 20480, hidden 256, time_horizon 128, max_steps 5e6, extrinsic only)
+Environment: Training.unity in Unity Editor (8 FloatingIslands), mlagents 0.16.1, TensorFlow 2.11.0, Python 3.7.9
+Trained in 3 parts (paused safely and resumed from checkpoint with --resume):
+  Part 1: 2026-12-02 06:48 - 09:44, steps 0 - 1,708,096 (10423 s)
+  Part 2: 2026-12-02 11:11 - 18:08, steps 1,708,096 - 4,924,096 (24966 s)
+  Part 3: 2026-12-02 19:14 - 19:39, steps 4,924,096 - 5,000,000 (1524 s)
+Total training time: 36912 s = 10.25 h (excluding pauses)
+Average speed: 74.1 s per 10k steps (median 65.3 s)
+First non-zero mean reward at step 140000; >=10 at 1390000; >=30 at 1740000
+Max mean reward (per 10k summary): 48.312 at step 4960000
+Mean reward over last 500k steps: 38.77 (std across summaries 4.77)
+Exported model: models/ppo_baseline_s3/Hummingbird.nn
+
+Checkpoints:
+    10000        66 s  reward  -0.375  (std 0.992)
+   100000       521 s  reward  -0.188  (std 0.496)
+   250000      1395 s  reward  -0.056  (std 0.157)
+   500000      2919 s  reward   0.000  (std 0.000)
+  1000000      6134 s  reward   0.000  (std 0.000)
+  1500000      8736 s  reward  17.190  (std 6.494)
+  2000000     11989 s  reward  31.618  (std 6.558)
+  2500000     16139 s  reward  34.946  (std 9.962)
+  3000000     19558 s  reward  36.635  (std 13.458)
+  3500000     23487 s  reward  41.442  (std 13.543)
+  4000000     27631 s  reward  38.061  (std 14.457)
+  4500000     30996 s  reward  37.033  (std 13.295)
+  5000000     36912 s  reward  36.701  (std 8.882)

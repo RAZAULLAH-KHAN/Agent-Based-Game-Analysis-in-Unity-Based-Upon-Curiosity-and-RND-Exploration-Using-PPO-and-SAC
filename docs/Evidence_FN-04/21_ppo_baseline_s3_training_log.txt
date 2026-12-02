@@ -1,0 +1,736 @@
+########## PART 1: ppo_baseline_s3.log ##########
+START 2026-12-02 06:48:54
+=== attempt 1 06:48:54
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-02 06:49:06 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-02 06:49:24 INFO [environment.py:111] Connected to Unity environment with package version 1.0.2-preview and communication version 1.0.0
+2026-12-02 06:49:24 INFO [environment.py:342] Connected new brain:
+Hummingbird?team=0
+2026-12-02 06:49:24 INFO [stats.py:130] Hyperparameters for behavior name ppo_baseline_s3_Hummingbird: 
+	trainer:	ppo
+	batch_size:	2048
+	beta:	0.005
+	buffer_size:	20480
+	epsilon:	0.2
+	hidden_units:	256
+	lambd:	0.95
+	learning_rate:	0.0003
+	learning_rate_schedule:	linear
+	max_steps:	5.0e6
+	memory_size:	128
+	normalize:	False
+	num_epoch:	3
+	num_layers:	2
+	time_horizon:	128
+	sequence_length:	64
+	summary_freq:	10000
+	use_recurrent:	False
+	vis_encode_type:	simple
+	reward_signals:	
+	  extrinsic:	
+	    strength:	1.0
+	    gamma:	0.99
+	summary_path:	ppo_baseline_s3_Hummingbird
+	model_path:	./models/ppo_baseline_s3/Hummingbird
+	keep_checkpoints:	5
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:274: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=tf.initializers.variance_scaling(1.0),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:118: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  reuse=tf.AUTO_REUSE,
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:638: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  value = tf.layers.dense(hidden_input, 1, name="{}_value".format(name))
+2026-12-02 06:50:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 10000. Time Elapsed: 66.384 s Mean Reward: -0.375. Std of Reward: 0.992. Training.
+2026-12-02 06:50:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 20000. Time Elapsed: 108.427 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 06:51:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 30000. Time Elapsed: 158.456 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 06:52:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 40000. Time Elapsed: 203.742 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 06:53:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 50000. Time Elapsed: 256.172 s Mean Reward: -1.833. Std of Reward: 2.603. Training.
+2026-12-02 06:54:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 60000. Time Elapsed: 308.714 s Mean Reward: -0.625. Std of Reward: 1.654. Training.
+2026-12-02 06:55:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 70000. Time Elapsed: 363.954 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 06:56:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 80000. Time Elapsed: 417.319 s Mean Reward: -0.200. Std of Reward: 0.510. Training.
+2026-12-02 06:56:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 90000. Time Elapsed: 471.136 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 06:57:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 100000. Time Elapsed: 520.608 s Mean Reward: -0.188. Std of Reward: 0.496. Training.
+2026-12-02 06:58:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 110000. Time Elapsed: 574.161 s Mean Reward: -0.125. Std of Reward: 0.331. Training.
+2026-12-02 06:59:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 120000. Time Elapsed: 623.246 s Mean Reward: -0.067. Std of Reward: 0.249. Training.
+2026-12-02 07:00:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 130000. Time Elapsed: 683.264 s Mean Reward: -0.611. Std of Reward: 1.286. Training.
+2026-12-02 07:01:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 140000. Time Elapsed: 741.922 s Mean Reward: 0.015. Std of Reward: 0.039. Training.
+2026-12-02 07:02:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 150000. Time Elapsed: 801.421 s Mean Reward: -0.125. Std of Reward: 0.331. Training.
+2026-12-02 07:03:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 160000. Time Elapsed: 855.870 s Mean Reward: -0.367. Std of Reward: 1.040. Training.
+2026-12-02 07:04:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 170000. Time Elapsed: 911.836 s Mean Reward: -0.500. Std of Reward: 1.247. Training.
+2026-12-02 07:05:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 180000. Time Elapsed: 967.477 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:06:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 190000. Time Elapsed: 1026.423 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:07:06 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 200000. Time Elapsed: 1082.945 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:08:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 210000. Time Elapsed: 1142.418 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:09:08 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 220000. Time Elapsed: 1205.183 s Mean Reward: -0.750. Std of Reward: 1.803. Training.
+2026-12-02 07:10:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 230000. Time Elapsed: 1266.382 s Mean Reward: -0.438. Std of Reward: 1.158. Training.
+2026-12-02 07:11:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 240000. Time Elapsed: 1330.080 s Mean Reward: -0.033. Std of Reward: 0.125. Training.
+2026-12-02 07:12:18 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 250000. Time Elapsed: 1394.643 s Mean Reward: -0.056. Std of Reward: 0.157. Training.
+2026-12-02 07:13:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 260000. Time Elapsed: 1470.226 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-02 07:14:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 270000. Time Elapsed: 1536.564 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:15:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 280000. Time Elapsed: 1598.130 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:16:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 290000. Time Elapsed: 1658.647 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:17:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 300000. Time Elapsed: 1720.392 s Mean Reward: -0.188. Std of Reward: 0.496. Training.
+2026-12-02 07:18:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 310000. Time Elapsed: 1780.452 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:19:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 320000. Time Elapsed: 1839.644 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:20:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 330000. Time Elapsed: 1901.388 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:21:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 340000. Time Elapsed: 1963.175 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:22:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 350000. Time Elapsed: 2023.612 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-02 07:23:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 360000. Time Elapsed: 2085.276 s Mean Reward: -0.100. Std of Reward: 0.271. Training.
+2026-12-02 07:24:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 370000. Time Elapsed: 2144.876 s Mean Reward: -0.222. Std of Reward: 0.629. Training.
+2026-12-02 07:25:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 380000. Time Elapsed: 2207.221 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:26:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 390000. Time Elapsed: 2265.709 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:27:50 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 07:27:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 400000. Time Elapsed: 2326.580 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:28:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 410000. Time Elapsed: 2386.260 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:29:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 420000. Time Elapsed: 2446.622 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:30:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 430000. Time Elapsed: 2506.536 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:31:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 440000. Time Elapsed: 2564.082 s Mean Reward: 0.032. Std of Reward: 0.119. Training.
+2026-12-02 07:32:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 450000. Time Elapsed: 2621.505 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:33:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 460000. Time Elapsed: 2678.943 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:34:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 470000. Time Elapsed: 2740.312 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:35:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 480000. Time Elapsed: 2799.262 s Mean Reward: -0.333. Std of Reward: 0.810. Training.
+2026-12-02 07:36:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 490000. Time Elapsed: 2859.713 s Mean Reward: -0.222. Std of Reward: 0.629. Training.
+2026-12-02 07:37:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 500000. Time Elapsed: 2919.016 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:38:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 510000. Time Elapsed: 2979.216 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:39:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 520000. Time Elapsed: 3036.852 s Mean Reward: -0.333. Std of Reward: 1.247. Training.
+2026-12-02 07:40:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 530000. Time Elapsed: 3094.518 s Mean Reward: -0.222. Std of Reward: 0.629. Training.
+2026-12-02 07:41:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 540000. Time Elapsed: 3154.310 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:42:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 550000. Time Elapsed: 3215.704 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:43:38 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 560000. Time Elapsed: 3274.855 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:44:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 570000. Time Elapsed: 3333.744 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:45:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 580000. Time Elapsed: 3391.732 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:46:34 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 590000. Time Elapsed: 3450.790 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:47:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 600000. Time Elapsed: 3507.154 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:48:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 610000. Time Elapsed: 3567.279 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:49:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 620000. Time Elapsed: 3625.267 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:50:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 630000. Time Elapsed: 3685.280 s Mean Reward: -0.312. Std of Reward: 0.827. Training.
+2026-12-02 07:51:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 640000. Time Elapsed: 3744.533 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:52:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 650000. Time Elapsed: 3801.571 s Mean Reward: -2.000. Std of Reward: 5.657. Training.
+2026-12-02 07:53:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 660000. Time Elapsed: 3858.849 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:54:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 670000. Time Elapsed: 3916.848 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:55:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 680000. Time Elapsed: 3976.536 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:56:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 690000. Time Elapsed: 4033.395 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:57:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 700000. Time Elapsed: 4090.198 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:58:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 710000. Time Elapsed: 4146.330 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 07:59:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 720000. Time Elapsed: 4205.888 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:00:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 730000. Time Elapsed: 4262.420 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:01:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 740000. Time Elapsed: 4320.712 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:02:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 750000. Time Elapsed: 4379.457 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:03:01 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 760000. Time Elapsed: 4438.524 s Mean Reward: -0.133. Std of Reward: 0.499. Training.
+2026-12-02 08:03:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 770000. Time Elapsed: 4495.971 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:05:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 780000. Time Elapsed: 4556.787 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:05:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 790000. Time Elapsed: 4615.574 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:06:55 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 08:06:55 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 800000. Time Elapsed: 4671.984 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:08:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 810000. Time Elapsed: 4739.449 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:10:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 820000. Time Elapsed: 4859.629 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:11:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 830000. Time Elapsed: 4975.004 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:13:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 840000. Time Elapsed: 5087.445 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:15:52 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 850000. Time Elapsed: 5208.734 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:17:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 860000. Time Elapsed: 5325.796 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:19:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 870000. Time Elapsed: 5433.022 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:20:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 880000. Time Elapsed: 5484.245 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:21:23 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 890000. Time Elapsed: 5540.369 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:22:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 900000. Time Elapsed: 5593.161 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:23:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 910000. Time Elapsed: 5646.453 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:24:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 920000. Time Elapsed: 5699.202 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:24:55 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 930000. Time Elapsed: 5751.677 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:25:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 940000. Time Elapsed: 5806.300 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:26:45 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 950000. Time Elapsed: 5862.069 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:27:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 960000. Time Elapsed: 5918.574 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:28:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 970000. Time Elapsed: 5973.843 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:29:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 980000. Time Elapsed: 6027.314 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:30:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 990000. Time Elapsed: 6082.187 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:31:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1000000. Time Elapsed: 6133.941 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:32:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1010000. Time Elapsed: 6190.476 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:33:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1020000. Time Elapsed: 6243.980 s Mean Reward: -0.170. Std of Reward: 0.450. Training.
+2026-12-02 08:34:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1030000. Time Elapsed: 6297.238 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:34:52 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1040000. Time Elapsed: 6348.539 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:35:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1050000. Time Elapsed: 6400.318 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:36:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1060000. Time Elapsed: 6455.660 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:37:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1070000. Time Elapsed: 6509.597 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:38:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1080000. Time Elapsed: 6564.848 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:39:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1090000. Time Elapsed: 6622.136 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:40:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1100000. Time Elapsed: 6676.347 s Mean Reward: 0.011. Std of Reward: 0.030. Training.
+2026-12-02 08:41:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1110000. Time Elapsed: 6729.362 s Mean Reward: 0.044. Std of Reward: 0.117. Training.
+2026-12-02 08:42:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1120000. Time Elapsed: 6784.342 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:43:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1130000. Time Elapsed: 6839.498 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:43:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1140000. Time Elapsed: 6893.527 s Mean Reward: 0.042. Std of Reward: 0.112. Training.
+2026-12-02 08:44:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1150000. Time Elapsed: 6944.487 s Mean Reward: 0.082. Std of Reward: 0.217. Training.
+2026-12-02 08:45:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1160000. Time Elapsed: 6995.551 s Mean Reward: 0.034. Std of Reward: 0.465. Training.
+2026-12-02 08:46:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1170000. Time Elapsed: 7048.963 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-02 08:47:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1180000. Time Elapsed: 7098.704 s Mean Reward: 0.052. Std of Reward: 0.138. Training.
+2026-12-02 08:48:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1190000. Time Elapsed: 7146.188 s Mean Reward: 0.049. Std of Reward: 0.131. Training.
+2026-12-02 08:49:02 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 08:49:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1200000. Time Elapsed: 7198.683 s Mean Reward: 0.385. Std of Reward: 0.738. Training.
+2026-12-02 08:49:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1210000. Time Elapsed: 7247.874 s Mean Reward: 0.508. Std of Reward: 0.873. Training.
+2026-12-02 08:50:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1220000. Time Elapsed: 7297.745 s Mean Reward: 0.326. Std of Reward: 0.862. Training.
+2026-12-02 08:51:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1230000. Time Elapsed: 7349.838 s Mean Reward: 0.585. Std of Reward: 1.004. Training.
+2026-12-02 08:52:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1240000. Time Elapsed: 7401.836 s Mean Reward: 1.327. Std of Reward: 1.478. Training.
+2026-12-02 08:53:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1250000. Time Elapsed: 7449.937 s Mean Reward: 1.506. Std of Reward: 1.872. Training.
+2026-12-02 08:54:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1260000. Time Elapsed: 7497.012 s Mean Reward: 1.696. Std of Reward: 1.617. Training.
+2026-12-02 08:54:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1270000. Time Elapsed: 7545.522 s Mean Reward: 2.465. Std of Reward: 1.871. Training.
+2026-12-02 08:55:34 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1280000. Time Elapsed: 7591.028 s Mean Reward: 2.245. Std of Reward: 1.913. Training.
+2026-12-02 08:56:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1290000. Time Elapsed: 7645.183 s Mean Reward: 2.084. Std of Reward: 1.844. Training.
+2026-12-02 08:57:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1300000. Time Elapsed: 7697.751 s Mean Reward: 4.038. Std of Reward: 2.850. Training.
+2026-12-02 08:58:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1310000. Time Elapsed: 7753.009 s Mean Reward: 4.127. Std of Reward: 3.576. Training.
+2026-12-02 08:59:06 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1320000. Time Elapsed: 7802.704 s Mean Reward: 3.138. Std of Reward: 2.015. Training.
+2026-12-02 08:59:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1330000. Time Elapsed: 7855.153 s Mean Reward: 3.951. Std of Reward: 3.242. Training.
+2026-12-02 09:00:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1340000. Time Elapsed: 7904.179 s Mean Reward: 7.278. Std of Reward: 3.046. Training.
+2026-12-02 09:01:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1350000. Time Elapsed: 7958.817 s Mean Reward: 6.169. Std of Reward: 2.592. Training.
+2026-12-02 09:02:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1360000. Time Elapsed: 8010.144 s Mean Reward: 8.487. Std of Reward: 5.066. Training.
+2026-12-02 09:03:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1370000. Time Elapsed: 8062.797 s Mean Reward: 8.813. Std of Reward: 3.134. Training.
+2026-12-02 09:04:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1380000. Time Elapsed: 8114.051 s Mean Reward: 9.311. Std of Reward: 3.858. Training.
+2026-12-02 09:05:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1390000. Time Elapsed: 8165.776 s Mean Reward: 11.547. Std of Reward: 4.859. Training.
+2026-12-02 09:05:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1400000. Time Elapsed: 8216.236 s Mean Reward: 11.834. Std of Reward: 5.975. Training.
+2026-12-02 09:06:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1410000. Time Elapsed: 8270.104 s Mean Reward: 13.011. Std of Reward: 5.409. Training.
+2026-12-02 09:07:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1420000. Time Elapsed: 8321.140 s Mean Reward: 11.607. Std of Reward: 6.112. Training.
+2026-12-02 09:08:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1430000. Time Elapsed: 8372.310 s Mean Reward: 10.646. Std of Reward: 6.216. Training.
+2026-12-02 09:09:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1440000. Time Elapsed: 8421.419 s Mean Reward: 15.542. Std of Reward: 5.630. Training.
+2026-12-02 09:10:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1450000. Time Elapsed: 8472.069 s Mean Reward: 14.487. Std of Reward: 6.160. Training.
+2026-12-02 09:11:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1460000. Time Elapsed: 8524.392 s Mean Reward: 15.005. Std of Reward: 6.148. Training.
+2026-12-02 09:12:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1470000. Time Elapsed: 8579.403 s Mean Reward: 15.712. Std of Reward: 7.947. Training.
+2026-12-02 09:12:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1480000. Time Elapsed: 8631.168 s Mean Reward: 20.723. Std of Reward: 7.104. Training.
+2026-12-02 09:13:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1490000. Time Elapsed: 8683.564 s Mean Reward: 19.447. Std of Reward: 7.641. Training.
+2026-12-02 09:14:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1500000. Time Elapsed: 8735.984 s Mean Reward: 17.190. Std of Reward: 6.494. Training.
+2026-12-02 09:15:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1510000. Time Elapsed: 8786.399 s Mean Reward: 24.617. Std of Reward: 7.147. Training.
+2026-12-02 09:16:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1520000. Time Elapsed: 8839.057 s Mean Reward: 17.947. Std of Reward: 5.853. Training.
+2026-12-02 09:17:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1530000. Time Elapsed: 8888.633 s Mean Reward: 17.072. Std of Reward: 7.122. Training.
+2026-12-02 09:18:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1540000. Time Elapsed: 8940.115 s Mean Reward: 17.295. Std of Reward: 6.515. Training.
+2026-12-02 09:18:52 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1550000. Time Elapsed: 8989.453 s Mean Reward: 16.980. Std of Reward: 7.510. Training.
+2026-12-02 09:19:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1560000. Time Elapsed: 9038.794 s Mean Reward: 21.409. Std of Reward: 6.538. Training.
+2026-12-02 09:20:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1570000. Time Elapsed: 9088.529 s Mean Reward: 22.878. Std of Reward: 12.599. Training.
+2026-12-02 09:21:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1580000. Time Elapsed: 9142.653 s Mean Reward: 23.281. Std of Reward: 7.228. Training.
+2026-12-02 09:22:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1590000. Time Elapsed: 9207.411 s Mean Reward: 23.861. Std of Reward: 8.088. Training.
+2026-12-02 09:24:25 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 09:24:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1600000. Time Elapsed: 9322.094 s Mean Reward: 21.650. Std of Reward: 9.789. Training.
+2026-12-02 09:26:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1610000. Time Elapsed: 9429.658 s Mean Reward: 20.812. Std of Reward: 7.909. Training.
+2026-12-02 09:28:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1620000. Time Elapsed: 9541.930 s Mean Reward: 19.101. Std of Reward: 8.440. Training.
+2026-12-02 09:29:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1630000. Time Elapsed: 9650.696 s Mean Reward: 25.230. Std of Reward: 4.842. Training.
+2026-12-02 09:31:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1640000. Time Elapsed: 9765.161 s Mean Reward: 24.711. Std of Reward: 5.185. Training.
+2026-12-02 09:33:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1650000. Time Elapsed: 9872.004 s Mean Reward: 22.909. Std of Reward: 8.874. Training.
+2026-12-02 09:35:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1660000. Time Elapsed: 9982.801 s Mean Reward: 22.906. Std of Reward: 7.281. Training.
+2026-12-02 09:37:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1670000. Time Elapsed: 10093.079 s Mean Reward: 20.321. Std of Reward: 8.535. Training.
+2026-12-02 09:39:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1680000. Time Elapsed: 10199.917 s Mean Reward: 25.163. Std of Reward: 10.271. Training.
+2026-12-02 09:40:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1690000. Time Elapsed: 10305.791 s Mean Reward: 25.843. Std of Reward: 7.801. Training.
+2026-12-02 09:42:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1700000. Time Elapsed: 10423.015 s Mean Reward: 23.175. Std of Reward: 4.521. Training.
+2026-12-02 09:44:21 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+2026-12-02 09:44:21 INFO [trainer_controller.py:116] Learning was interrupted. Please wait while the graph is generated.
+2026-12-02 09:44:22 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 09:44:22 INFO [model_serialization.py:221] List of nodes to export for brain :Hummingbird?team=0
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	is_continuous_control
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	version_number
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	memory_size
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	action_output_shape
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	action
+2026-12-02 09:44:22 INFO [model_serialization.py:223] 	action_probs
+2026-12-02 09:44:22 INFO [model_serialization.py:76] Exported ./models/ppo_baseline_s3/Hummingbird.nn file
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+Converting ./models/ppo_baseline_s3/Hummingbird/frozen_graph_def.pb to ./models/ppo_baseline_s3/Hummingbird.nn
+IGNORED: Shape unknown layer
+IGNORED: StopGradient unknown layer
+GLOBALS: 'is_continuous_control', 'version_number', 'memory_size', 'action_output_shape'
+IN: 'vector_observation': [-1, 1, 1, 46] => 'policy/main_graph_0/hidden_0/BiasAdd'
+OUT: 'action', 'action_probs'
+DONE: wrote ./models/ppo_baseline_s3/Hummingbird.nn file.
+=== finished rc=0 2026-12-02 09:44:23
+########## PART 2: ppo_baseline_s3_resume1.log ##########
+START 2026-12-02 11:11:14
+=== attempt 1 11:11:14
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-02 11:11:24 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-02 11:11:41 INFO [environment.py:111] Connected to Unity environment with package version 1.0.2-preview and communication version 1.0.0
+2026-12-02 11:11:41 INFO [environment.py:342] Connected new brain:
+Hummingbird?team=0
+2026-12-02 11:11:41 INFO [stats.py:130] Hyperparameters for behavior name ppo_baseline_s3_Hummingbird: 
+	trainer:	ppo
+	batch_size:	2048
+	beta:	0.005
+	buffer_size:	20480
+	epsilon:	0.2
+	hidden_units:	256
+	lambd:	0.95
+	learning_rate:	0.0003
+	learning_rate_schedule:	linear
+	max_steps:	5.0e6
+	memory_size:	128
+	normalize:	False
+	num_epoch:	3
+	num_layers:	2
+	time_horizon:	128
+	sequence_length:	64
+	summary_freq:	10000
+	use_recurrent:	False
+	vis_encode_type:	simple
+	reward_signals:	
+	  extrinsic:	
+	    strength:	1.0
+	    gamma:	0.99
+	summary_path:	ppo_baseline_s3_Hummingbird
+	model_path:	./models/ppo_baseline_s3/Hummingbird
+	keep_checkpoints:	5
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:274: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=tf.initializers.variance_scaling(1.0),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:118: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  reuse=tf.AUTO_REUSE,
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:638: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  value = tf.layers.dense(hidden_input, 1, name="{}_value".format(name))
+2026-12-02 11:11:42 INFO [tf_policy.py:118] Loading model for brain Hummingbird?team=0 from ./models/ppo_baseline_s3/Hummingbird.
+2026-12-02 11:11:42 INFO [tf_policy.py:148] Resuming training from step 1708096.
+2026-12-02 11:11:55 INFO [stats.py:120] ppo_baseline_s3_Hummingbird: Step: 1710000. No episode was completed since last summary. Training.
+2026-12-02 11:12:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1720000. Time Elapsed: 90.005 s Mean Reward: 26.006. Std of Reward: 7.110. Training.
+2026-12-02 11:13:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1730000. Time Elapsed: 147.214 s Mean Reward: 28.178. Std of Reward: 3.677. Training.
+2026-12-02 11:14:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1740000. Time Elapsed: 193.508 s Mean Reward: 32.549. Std of Reward: 5.798. Training.
+2026-12-02 11:15:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1750000. Time Elapsed: 242.096 s Mean Reward: 24.959. Std of Reward: 6.080. Training.
+2026-12-02 11:16:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1760000. Time Elapsed: 292.224 s Mean Reward: 26.361. Std of Reward: 6.629. Training.
+2026-12-02 11:16:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1770000. Time Elapsed: 339.729 s Mean Reward: 27.641. Std of Reward: 5.354. Training.
+2026-12-02 11:17:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1780000. Time Elapsed: 386.911 s Mean Reward: 24.701. Std of Reward: 9.714. Training.
+2026-12-02 11:18:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1790000. Time Elapsed: 434.638 s Mean Reward: 30.448. Std of Reward: 5.015. Training.
+2026-12-02 11:19:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1800000. Time Elapsed: 482.023 s Mean Reward: 32.420. Std of Reward: 12.747. Training.
+2026-12-02 11:20:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1810000. Time Elapsed: 526.403 s Mean Reward: 26.941. Std of Reward: 12.493. Training.
+2026-12-02 11:20:56 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1820000. Time Elapsed: 577.500 s Mean Reward: 28.051. Std of Reward: 9.616. Training.
+2026-12-02 11:21:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1830000. Time Elapsed: 624.070 s Mean Reward: 28.415. Std of Reward: 9.566. Training.
+2026-12-02 11:22:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1840000. Time Elapsed: 678.374 s Mean Reward: 30.558. Std of Reward: 9.887. Training.
+2026-12-02 11:23:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1850000. Time Elapsed: 729.720 s Mean Reward: 28.632. Std of Reward: 5.510. Training.
+2026-12-02 11:24:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1860000. Time Elapsed: 783.522 s Mean Reward: 29.495. Std of Reward: 8.145. Training.
+2026-12-02 11:25:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1870000. Time Elapsed: 835.580 s Mean Reward: 31.754. Std of Reward: 5.710. Training.
+2026-12-02 11:26:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1880000. Time Elapsed: 892.357 s Mean Reward: 23.954. Std of Reward: 7.973. Training.
+2026-12-02 11:27:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1890000. Time Elapsed: 948.482 s Mean Reward: 30.199. Std of Reward: 9.405. Training.
+2026-12-02 11:28:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1900000. Time Elapsed: 1005.794 s Mean Reward: 26.838. Std of Reward: 11.658. Training.
+2026-12-02 11:28:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1910000. Time Elapsed: 1058.743 s Mean Reward: 35.521. Std of Reward: 9.428. Training.
+2026-12-02 11:29:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1920000. Time Elapsed: 1114.206 s Mean Reward: 29.177. Std of Reward: 10.870. Training.
+2026-12-02 11:30:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1930000. Time Elapsed: 1171.261 s Mean Reward: 30.598. Std of Reward: 13.783. Training.
+2026-12-02 11:31:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1940000. Time Elapsed: 1222.276 s Mean Reward: 29.010. Std of Reward: 9.457. Training.
+2026-12-02 11:32:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1950000. Time Elapsed: 1277.766 s Mean Reward: 33.577. Std of Reward: 6.913. Training.
+2026-12-02 11:33:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1960000. Time Elapsed: 1333.600 s Mean Reward: 32.470. Std of Reward: 7.437. Training.
+2026-12-02 11:34:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1970000. Time Elapsed: 1392.305 s Mean Reward: 27.976. Std of Reward: 8.641. Training.
+2026-12-02 11:35:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1980000. Time Elapsed: 1451.111 s Mean Reward: 32.996. Std of Reward: 8.974. Training.
+2026-12-02 11:36:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 1990000. Time Elapsed: 1510.018 s Mean Reward: 28.958. Std of Reward: 9.356. Training.
+2026-12-02 11:37:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2000000. Time Elapsed: 1566.082 s Mean Reward: 31.618. Std of Reward: 6.558. Training.
+2026-12-02 11:38:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2010000. Time Elapsed: 1629.242 s Mean Reward: 26.014. Std of Reward: 11.422. Training.
+2026-12-02 11:39:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2020000. Time Elapsed: 1685.109 s Mean Reward: 33.530. Std of Reward: 5.713. Training.
+2026-12-02 11:40:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2030000. Time Elapsed: 1739.950 s Mean Reward: 32.990. Std of Reward: 10.003. Training.
+2026-12-02 11:41:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2040000. Time Elapsed: 1803.181 s Mean Reward: 31.164. Std of Reward: 11.459. Training.
+2026-12-02 11:42:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2050000. Time Elapsed: 1863.348 s Mean Reward: 28.248. Std of Reward: 6.687. Training.
+2026-12-02 11:43:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2060000. Time Elapsed: 1928.640 s Mean Reward: 32.196. Std of Reward: 8.061. Training.
+2026-12-02 11:44:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2070000. Time Elapsed: 2002.497 s Mean Reward: 35.057. Std of Reward: 6.499. Training.
+2026-12-02 11:45:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2080000. Time Elapsed: 2060.335 s Mean Reward: 29.703. Std of Reward: 7.048. Training.
+2026-12-02 11:47:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2090000. Time Elapsed: 2145.799 s Mean Reward: 31.943. Std of Reward: 8.634. Training.
+2026-12-02 11:48:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2100000. Time Elapsed: 2221.608 s Mean Reward: 28.748. Std of Reward: 10.235. Training.
+2026-12-02 11:49:12 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 11:49:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2110000. Time Elapsed: 2285.850 s Mean Reward: 35.255. Std of Reward: 10.998. Training.
+2026-12-02 11:50:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2120000. Time Elapsed: 2347.887 s Mean Reward: 33.627. Std of Reward: 12.880. Training.
+2026-12-02 11:51:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2130000. Time Elapsed: 2418.692 s Mean Reward: 30.880. Std of Reward: 12.860. Training.
+2026-12-02 11:52:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2140000. Time Elapsed: 2489.741 s Mean Reward: 34.378. Std of Reward: 8.600. Training.
+2026-12-02 11:53:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2150000. Time Elapsed: 2560.383 s Mean Reward: 31.729. Std of Reward: 13.341. Training.
+2026-12-02 11:55:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2160000. Time Elapsed: 2630.763 s Mean Reward: 29.879. Std of Reward: 6.519. Training.
+2026-12-02 11:56:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2170000. Time Elapsed: 2705.690 s Mean Reward: 33.487. Std of Reward: 13.829. Training.
+2026-12-02 11:57:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2180000. Time Elapsed: 2793.882 s Mean Reward: 32.623. Std of Reward: 9.155. Training.
+2026-12-02 11:58:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2190000. Time Elapsed: 2860.470 s Mean Reward: 34.221. Std of Reward: 9.479. Training.
+2026-12-02 12:00:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2200000. Time Elapsed: 2956.653 s Mean Reward: 38.053. Std of Reward: 4.234. Training.
+2026-12-02 12:02:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2210000. Time Elapsed: 3068.250 s Mean Reward: 36.933. Std of Reward: 5.801. Training.
+2026-12-02 12:04:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2220000. Time Elapsed: 3180.593 s Mean Reward: 33.379. Std of Reward: 6.722. Training.
+2026-12-02 12:06:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2230000. Time Elapsed: 3320.676 s Mean Reward: 37.953. Std of Reward: 8.713. Training.
+2026-12-02 12:08:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2240000. Time Elapsed: 3437.299 s Mean Reward: 31.134. Std of Reward: 9.461. Training.
+2026-12-02 12:10:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2250000. Time Elapsed: 3545.554 s Mean Reward: 29.039. Std of Reward: 10.576. Training.
+2026-12-02 12:12:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2260000. Time Elapsed: 3657.449 s Mean Reward: 32.713. Std of Reward: 9.448. Training.
+2026-12-02 12:14:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2270000. Time Elapsed: 3765.223 s Mean Reward: 39.501. Std of Reward: 4.774. Training.
+2026-12-02 12:16:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2280000. Time Elapsed: 3911.457 s Mean Reward: 26.917. Std of Reward: 12.029. Training.
+2026-12-02 12:18:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2290000. Time Elapsed: 4032.241 s Mean Reward: 36.184. Std of Reward: 9.534. Training.
+2026-12-02 12:20:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2300000. Time Elapsed: 4150.642 s Mean Reward: 30.182. Std of Reward: 9.791. Training.
+2026-12-02 12:22:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2310000. Time Elapsed: 4272.322 s Mean Reward: 38.116. Std of Reward: 9.352. Training.
+2026-12-02 12:24:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2320000. Time Elapsed: 4384.849 s Mean Reward: 31.347. Std of Reward: 5.994. Training.
+2026-12-02 12:26:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2330000. Time Elapsed: 4489.856 s Mean Reward: 35.911. Std of Reward: 14.205. Training.
+2026-12-02 12:28:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2340000. Time Elapsed: 4605.958 s Mean Reward: 33.811. Std of Reward: 11.444. Training.
+2026-12-02 12:30:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2350000. Time Elapsed: 4724.593 s Mean Reward: 32.891. Std of Reward: 5.274. Training.
+2026-12-02 12:31:56 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2360000. Time Elapsed: 4837.004 s Mean Reward: 35.630. Std of Reward: 10.726. Training.
+2026-12-02 12:33:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2370000. Time Elapsed: 4950.538 s Mean Reward: 26.796. Std of Reward: 10.679. Training.
+2026-12-02 12:34:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2380000. Time Elapsed: 5018.712 s Mean Reward: 36.369. Std of Reward: 12.054. Training.
+2026-12-02 12:35:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2390000. Time Elapsed: 5070.833 s Mean Reward: 34.636. Std of Reward: 10.271. Training.
+2026-12-02 12:36:38 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2400000. Time Elapsed: 5118.861 s Mean Reward: 35.078. Std of Reward: 13.850. Training.
+2026-12-02 12:37:34 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2410000. Time Elapsed: 5175.640 s Mean Reward: 31.027. Std of Reward: 13.138. Training.
+2026-12-02 12:38:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2420000. Time Elapsed: 5227.350 s Mean Reward: 36.011. Std of Reward: 12.877. Training.
+2026-12-02 12:39:23 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2430000. Time Elapsed: 5284.678 s Mean Reward: 31.597. Std of Reward: 13.801. Training.
+2026-12-02 12:40:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2440000. Time Elapsed: 5341.493 s Mean Reward: 34.534. Std of Reward: 11.775. Training.
+2026-12-02 12:41:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2450000. Time Elapsed: 5401.158 s Mean Reward: 38.432. Std of Reward: 7.034. Training.
+2026-12-02 12:42:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2460000. Time Elapsed: 5460.610 s Mean Reward: 36.257. Std of Reward: 7.325. Training.
+2026-12-02 12:43:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2470000. Time Elapsed: 5521.446 s Mean Reward: 30.052. Std of Reward: 10.535. Training.
+2026-12-02 12:44:23 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2480000. Time Elapsed: 5584.126 s Mean Reward: 36.703. Std of Reward: 8.697. Training.
+2026-12-02 12:45:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2490000. Time Elapsed: 5651.737 s Mean Reward: 35.426. Std of Reward: 12.860. Training.
+2026-12-02 12:46:34 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2500000. Time Elapsed: 5715.543 s Mean Reward: 34.946. Std of Reward: 9.962. Training.
+2026-12-02 12:47:27 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 12:47:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2510000. Time Elapsed: 5781.046 s Mean Reward: 35.799. Std of Reward: 9.469. Training.
+2026-12-02 12:48:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2520000. Time Elapsed: 5845.834 s Mean Reward: 38.603. Std of Reward: 5.749. Training.
+2026-12-02 12:49:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2530000. Time Elapsed: 5912.168 s Mean Reward: 33.008. Std of Reward: 14.527. Training.
+2026-12-02 12:51:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2540000. Time Elapsed: 5982.954 s Mean Reward: 36.711. Std of Reward: 9.137. Training.
+2026-12-02 12:52:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2550000. Time Elapsed: 6045.166 s Mean Reward: 37.392. Std of Reward: 12.391. Training.
+2026-12-02 12:53:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2560000. Time Elapsed: 6105.807 s Mean Reward: 39.838. Std of Reward: 5.447. Training.
+2026-12-02 12:54:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2570000. Time Elapsed: 6173.877 s Mean Reward: 37.130. Std of Reward: 11.718. Training.
+2026-12-02 12:55:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2580000. Time Elapsed: 6236.583 s Mean Reward: 30.122. Std of Reward: 11.308. Training.
+2026-12-02 12:56:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2590000. Time Elapsed: 6300.104 s Mean Reward: 34.745. Std of Reward: 7.363. Training.
+2026-12-02 12:57:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2600000. Time Elapsed: 6366.971 s Mean Reward: 35.499. Std of Reward: 10.767. Training.
+2026-12-02 12:58:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2610000. Time Elapsed: 6432.373 s Mean Reward: 33.927. Std of Reward: 11.623. Training.
+2026-12-02 12:59:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2620000. Time Elapsed: 6498.110 s Mean Reward: 33.243. Std of Reward: 11.439. Training.
+2026-12-02 13:00:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2630000. Time Elapsed: 6561.899 s Mean Reward: 38.555. Std of Reward: 8.737. Training.
+2026-12-02 13:01:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2640000. Time Elapsed: 6627.751 s Mean Reward: 34.934. Std of Reward: 12.521. Training.
+2026-12-02 13:02:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2650000. Time Elapsed: 6693.925 s Mean Reward: 31.940. Std of Reward: 14.166. Training.
+2026-12-02 13:04:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2660000. Time Elapsed: 6764.221 s Mean Reward: 34.266. Std of Reward: 11.327. Training.
+2026-12-02 13:05:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2670000. Time Elapsed: 6834.701 s Mean Reward: 42.159. Std of Reward: 9.735. Training.
+2026-12-02 13:06:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2680000. Time Elapsed: 6907.832 s Mean Reward: 36.134. Std of Reward: 5.748. Training.
+2026-12-02 13:07:45 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2690000. Time Elapsed: 6985.951 s Mean Reward: 33.084. Std of Reward: 9.601. Training.
+2026-12-02 13:08:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2700000. Time Elapsed: 7058.451 s Mean Reward: 36.190. Std of Reward: 8.090. Training.
+2026-12-02 13:10:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2710000. Time Elapsed: 7138.702 s Mean Reward: 37.154. Std of Reward: 7.070. Training.
+2026-12-02 13:11:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2720000. Time Elapsed: 7218.790 s Mean Reward: 38.880. Std of Reward: 5.639. Training.
+2026-12-02 13:12:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2730000. Time Elapsed: 7291.801 s Mean Reward: 40.730. Std of Reward: 10.529. Training.
+2026-12-02 13:14:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2740000. Time Elapsed: 7363.412 s Mean Reward: 37.884. Std of Reward: 6.887. Training.
+2026-12-02 13:15:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2750000. Time Elapsed: 7431.641 s Mean Reward: 34.650. Std of Reward: 15.111. Training.
+2026-12-02 13:16:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2760000. Time Elapsed: 7502.097 s Mean Reward: 45.030. Std of Reward: 6.289. Training.
+2026-12-02 13:17:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2770000. Time Elapsed: 7569.003 s Mean Reward: 38.639. Std of Reward: 8.246. Training.
+2026-12-02 13:18:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2780000. Time Elapsed: 7634.278 s Mean Reward: 37.565. Std of Reward: 9.661. Training.
+2026-12-02 13:19:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2790000. Time Elapsed: 7697.520 s Mean Reward: 34.412. Std of Reward: 10.243. Training.
+2026-12-02 13:20:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2800000. Time Elapsed: 7768.188 s Mean Reward: 38.422. Std of Reward: 7.549. Training.
+2026-12-02 13:21:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2810000. Time Elapsed: 7832.697 s Mean Reward: 39.202. Std of Reward: 4.742. Training.
+2026-12-02 13:22:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2820000. Time Elapsed: 7895.303 s Mean Reward: 39.921. Std of Reward: 12.551. Training.
+2026-12-02 13:23:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2830000. Time Elapsed: 7959.955 s Mean Reward: 37.615. Std of Reward: 10.593. Training.
+2026-12-02 13:25:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2840000. Time Elapsed: 8025.408 s Mean Reward: 39.881. Std of Reward: 7.540. Training.
+2026-12-02 13:26:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2850000. Time Elapsed: 8091.526 s Mean Reward: 40.124. Std of Reward: 10.197. Training.
+2026-12-02 13:27:08 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2860000. Time Elapsed: 8149.535 s Mean Reward: 40.548. Std of Reward: 11.523. Training.
+2026-12-02 13:28:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2870000. Time Elapsed: 8214.952 s Mean Reward: 39.245. Std of Reward: 4.266. Training.
+2026-12-02 13:29:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2880000. Time Elapsed: 8275.478 s Mean Reward: 39.769. Std of Reward: 10.077. Training.
+2026-12-02 13:30:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2890000. Time Elapsed: 8335.458 s Mean Reward: 37.428. Std of Reward: 9.503. Training.
+2026-12-02 13:31:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2900000. Time Elapsed: 8398.781 s Mean Reward: 38.113. Std of Reward: 9.471. Training.
+2026-12-02 13:32:15 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 13:32:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2910000. Time Elapsed: 8471.298 s Mean Reward: 36.050. Std of Reward: 7.105. Training.
+2026-12-02 13:33:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2920000. Time Elapsed: 8541.592 s Mean Reward: 40.284. Std of Reward: 6.076. Training.
+2026-12-02 13:34:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2930000. Time Elapsed: 8611.452 s Mean Reward: 35.507. Std of Reward: 8.647. Training.
+2026-12-02 13:35:45 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2940000. Time Elapsed: 8666.287 s Mean Reward: 34.967. Std of Reward: 16.963. Training.
+2026-12-02 13:36:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2950000. Time Elapsed: 8738.416 s Mean Reward: 31.809. Std of Reward: 14.995. Training.
+2026-12-02 13:38:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2960000. Time Elapsed: 8812.622 s Mean Reward: 40.770. Std of Reward: 9.716. Training.
+2026-12-02 13:39:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2970000. Time Elapsed: 8889.722 s Mean Reward: 35.977. Std of Reward: 10.148. Training.
+2026-12-02 13:40:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2980000. Time Elapsed: 8960.988 s Mean Reward: 42.336. Std of Reward: 6.270. Training.
+2026-12-02 13:41:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 2990000. Time Elapsed: 9029.425 s Mean Reward: 32.908. Std of Reward: 9.153. Training.
+2026-12-02 13:43:34 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3000000. Time Elapsed: 9135.051 s Mean Reward: 36.635. Std of Reward: 13.458. Training.
+2026-12-02 13:45:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3010000. Time Elapsed: 9247.398 s Mean Reward: 42.281. Std of Reward: 8.310. Training.
+2026-12-02 13:47:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3020000. Time Elapsed: 9366.795 s Mean Reward: 32.497. Std of Reward: 13.498. Training.
+2026-12-02 13:49:01 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3030000. Time Elapsed: 9461.922 s Mean Reward: 37.405. Std of Reward: 10.407. Training.
+2026-12-02 13:49:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3040000. Time Elapsed: 9510.435 s Mean Reward: 35.102. Std of Reward: 12.324. Training.
+2026-12-02 13:50:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3050000. Time Elapsed: 9557.088 s Mean Reward: 33.958. Std of Reward: 17.200. Training.
+2026-12-02 13:51:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3060000. Time Elapsed: 9606.169 s Mean Reward: 36.206. Std of Reward: 12.320. Training.
+2026-12-02 13:52:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3070000. Time Elapsed: 9654.549 s Mean Reward: 36.241. Std of Reward: 8.368. Training.
+2026-12-02 13:53:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3080000. Time Elapsed: 9710.994 s Mean Reward: 42.161. Std of Reward: 9.170. Training.
+2026-12-02 13:54:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3090000. Time Elapsed: 9781.929 s Mean Reward: 33.502. Std of Reward: 14.253. Training.
+2026-12-02 13:55:06 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3100000. Time Elapsed: 9827.379 s Mean Reward: 33.843. Std of Reward: 12.429. Training.
+2026-12-02 13:56:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3110000. Time Elapsed: 9886.565 s Mean Reward: 37.678. Std of Reward: 8.607. Training.
+2026-12-02 13:57:18 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3120000. Time Elapsed: 9959.750 s Mean Reward: 34.838. Std of Reward: 15.505. Training.
+2026-12-02 13:58:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3130000. Time Elapsed: 10012.040 s Mean Reward: 37.075. Std of Reward: 15.454. Training.
+2026-12-02 13:59:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3140000. Time Elapsed: 10071.375 s Mean Reward: 36.254. Std of Reward: 14.595. Training.
+2026-12-02 14:00:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3150000. Time Elapsed: 10137.942 s Mean Reward: 35.761. Std of Reward: 8.508. Training.
+2026-12-02 14:01:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3160000. Time Elapsed: 10196.629 s Mean Reward: 37.449. Std of Reward: 6.243. Training.
+2026-12-02 14:02:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3170000. Time Elapsed: 10269.292 s Mean Reward: 36.379. Std of Reward: 9.062. Training.
+2026-12-02 14:03:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3180000. Time Elapsed: 10328.739 s Mean Reward: 42.055. Std of Reward: 9.349. Training.
+2026-12-02 14:04:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3190000. Time Elapsed: 10391.857 s Mean Reward: 35.032. Std of Reward: 10.470. Training.
+2026-12-02 14:05:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3200000. Time Elapsed: 10457.011 s Mean Reward: 36.805. Std of Reward: 10.821. Training.
+2026-12-02 14:06:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3210000. Time Elapsed: 10518.592 s Mean Reward: 33.599. Std of Reward: 9.915. Training.
+2026-12-02 14:07:39 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3220000. Time Elapsed: 10580.044 s Mean Reward: 36.659. Std of Reward: 12.735. Training.
+2026-12-02 14:08:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3230000. Time Elapsed: 10644.662 s Mean Reward: 38.597. Std of Reward: 14.155. Training.
+2026-12-02 14:09:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3240000. Time Elapsed: 10713.905 s Mean Reward: 37.599. Std of Reward: 8.916. Training.
+2026-12-02 14:11:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3250000. Time Elapsed: 10793.228 s Mean Reward: 39.965. Std of Reward: 8.550. Training.
+2026-12-02 14:12:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3260000. Time Elapsed: 10865.313 s Mean Reward: 41.708. Std of Reward: 8.025. Training.
+2026-12-02 14:13:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3270000. Time Elapsed: 10931.556 s Mean Reward: 44.201. Std of Reward: 9.023. Training.
+2026-12-02 14:14:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3280000. Time Elapsed: 11008.294 s Mean Reward: 43.550. Std of Reward: 4.625. Training.
+2026-12-02 14:16:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3290000. Time Elapsed: 11086.398 s Mean Reward: 35.411. Std of Reward: 10.489. Training.
+2026-12-02 14:17:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3300000. Time Elapsed: 11167.391 s Mean Reward: 37.945. Std of Reward: 9.588. Training.
+2026-12-02 14:18:29 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 14:18:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3310000. Time Elapsed: 11243.456 s Mean Reward: 36.790. Std of Reward: 14.653. Training.
+2026-12-02 14:19:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3320000. Time Elapsed: 11311.939 s Mean Reward: 44.063. Std of Reward: 6.072. Training.
+2026-12-02 14:21:38 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3330000. Time Elapsed: 11418.949 s Mean Reward: 30.897. Std of Reward: 16.278. Training.
+2026-12-02 14:22:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3340000. Time Elapsed: 11485.040 s Mean Reward: 39.900. Std of Reward: 11.116. Training.
+2026-12-02 14:24:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3350000. Time Elapsed: 11566.714 s Mean Reward: 41.590. Std of Reward: 9.704. Training.
+2026-12-02 14:25:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3360000. Time Elapsed: 11657.014 s Mean Reward: 36.428. Std of Reward: 9.449. Training.
+2026-12-02 14:26:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3370000. Time Elapsed: 11739.396 s Mean Reward: 38.896. Std of Reward: 10.251. Training.
+2026-12-02 14:28:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3380000. Time Elapsed: 11823.288 s Mean Reward: 42.732. Std of Reward: 7.254. Training.
+2026-12-02 14:29:52 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3390000. Time Elapsed: 11913.101 s Mean Reward: 36.369. Std of Reward: 15.241. Training.
+2026-12-02 14:31:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3400000. Time Elapsed: 12028.740 s Mean Reward: 38.891. Std of Reward: 11.498. Training.
+2026-12-02 14:33:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3410000. Time Elapsed: 12129.813 s Mean Reward: 38.960. Std of Reward: 14.491. Training.
+2026-12-02 14:35:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3420000. Time Elapsed: 12233.985 s Mean Reward: 37.364. Std of Reward: 13.017. Training.
+2026-12-02 14:36:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3430000. Time Elapsed: 12327.544 s Mean Reward: 34.902. Std of Reward: 9.443. Training.
+2026-12-02 14:38:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3440000. Time Elapsed: 12442.104 s Mean Reward: 39.863. Std of Reward: 6.532. Training.
+2026-12-02 14:40:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3450000. Time Elapsed: 12560.984 s Mean Reward: 32.229. Std of Reward: 11.014. Training.
+2026-12-02 14:42:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3460000. Time Elapsed: 12691.931 s Mean Reward: 41.248. Std of Reward: 8.929. Training.
+2026-12-02 14:44:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3470000. Time Elapsed: 12790.107 s Mean Reward: 37.389. Std of Reward: 15.454. Training.
+2026-12-02 14:45:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3480000. Time Elapsed: 12879.218 s Mean Reward: 39.507. Std of Reward: 12.489. Training.
+2026-12-02 14:47:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3490000. Time Elapsed: 12970.842 s Mean Reward: 33.966. Std of Reward: 9.673. Training.
+2026-12-02 14:49:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3500000. Time Elapsed: 13064.366 s Mean Reward: 41.442. Std of Reward: 13.543. Training.
+2026-12-02 14:50:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3510000. Time Elapsed: 13153.510 s Mean Reward: 40.436. Std of Reward: 14.849. Training.
+2026-12-02 14:52:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3520000. Time Elapsed: 13251.997 s Mean Reward: 29.844. Std of Reward: 16.416. Training.
+2026-12-02 14:53:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3530000. Time Elapsed: 13344.106 s Mean Reward: 42.552. Std of Reward: 5.876. Training.
+2026-12-02 14:55:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3540000. Time Elapsed: 13433.616 s Mean Reward: 38.488. Std of Reward: 8.007. Training.
+2026-12-02 14:56:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3550000. Time Elapsed: 13513.633 s Mean Reward: 32.071. Std of Reward: 9.978. Training.
+2026-12-02 14:57:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3560000. Time Elapsed: 13594.890 s Mean Reward: 42.938. Std of Reward: 5.444. Training.
+2026-12-02 14:59:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3570000. Time Elapsed: 13694.493 s Mean Reward: 37.376. Std of Reward: 10.903. Training.
+2026-12-02 15:01:18 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3580000. Time Elapsed: 13799.304 s Mean Reward: 41.756. Std of Reward: 11.443. Training.
+2026-12-02 15:03:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3590000. Time Elapsed: 13904.725 s Mean Reward: 41.160. Std of Reward: 8.999. Training.
+2026-12-02 15:04:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3600000. Time Elapsed: 14002.529 s Mean Reward: 34.492. Std of Reward: 14.235. Training.
+2026-12-02 15:06:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3610000. Time Elapsed: 14092.735 s Mean Reward: 36.692. Std of Reward: 10.406. Training.
+2026-12-02 15:07:53 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3620000. Time Elapsed: 14194.018 s Mean Reward: 33.735. Std of Reward: 15.795. Training.
+2026-12-02 15:09:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3630000. Time Elapsed: 14274.963 s Mean Reward: 44.128. Std of Reward: 9.621. Training.
+2026-12-02 15:10:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3640000. Time Elapsed: 14361.719 s Mean Reward: 35.581. Std of Reward: 11.314. Training.
+2026-12-02 15:12:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3650000. Time Elapsed: 14454.584 s Mean Reward: 38.446. Std of Reward: 7.677. Training.
+2026-12-02 15:13:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3660000. Time Elapsed: 14540.874 s Mean Reward: 30.708. Std of Reward: 14.986. Training.
+2026-12-02 15:14:52 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3670000. Time Elapsed: 14613.674 s Mean Reward: 34.932. Std of Reward: 9.616. Training.
+2026-12-02 15:16:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3680000. Time Elapsed: 14707.077 s Mean Reward: 32.051. Std of Reward: 13.351. Training.
+2026-12-02 15:18:01 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3690000. Time Elapsed: 14802.597 s Mean Reward: 40.438. Std of Reward: 10.522. Training.
+2026-12-02 15:19:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3700000. Time Elapsed: 14892.359 s Mean Reward: 41.961. Std of Reward: 7.160. Training.
+2026-12-02 15:20:45 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 15:21:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3710000. Time Elapsed: 14990.330 s Mean Reward: 38.897. Std of Reward: 7.314. Training.
+2026-12-02 15:23:04 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3720000. Time Elapsed: 15105.716 s Mean Reward: 38.650. Std of Reward: 12.999. Training.
+2026-12-02 15:24:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3730000. Time Elapsed: 15178.267 s Mean Reward: 42.323. Std of Reward: 10.265. Training.
+2026-12-02 15:25:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3740000. Time Elapsed: 15254.314 s Mean Reward: 36.468. Std of Reward: 9.931. Training.
+2026-12-02 15:26:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3750000. Time Elapsed: 15330.276 s Mean Reward: 40.120. Std of Reward: 6.472. Training.
+2026-12-02 15:27:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3760000. Time Elapsed: 15394.932 s Mean Reward: 38.191. Std of Reward: 6.169. Training.
+2026-12-02 15:29:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3770000. Time Elapsed: 15471.741 s Mean Reward: 37.674. Std of Reward: 13.821. Training.
+2026-12-02 15:30:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3780000. Time Elapsed: 15547.902 s Mean Reward: 37.890. Std of Reward: 9.609. Training.
+2026-12-02 15:31:38 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3790000. Time Elapsed: 15619.720 s Mean Reward: 35.432. Std of Reward: 12.804. Training.
+2026-12-02 15:32:55 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3800000. Time Elapsed: 15696.058 s Mean Reward: 43.804. Std of Reward: 8.414. Training.
+2026-12-02 15:34:01 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3810000. Time Elapsed: 15762.288 s Mean Reward: 38.862. Std of Reward: 7.844. Training.
+2026-12-02 15:35:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3820000. Time Elapsed: 15838.640 s Mean Reward: 34.942. Std of Reward: 12.231. Training.
+2026-12-02 15:36:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3830000. Time Elapsed: 15907.512 s Mean Reward: 44.133. Std of Reward: 8.655. Training.
+2026-12-02 15:37:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3840000. Time Elapsed: 15983.207 s Mean Reward: 33.610. Std of Reward: 17.397. Training.
+2026-12-02 15:38:55 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3850000. Time Elapsed: 16056.036 s Mean Reward: 41.298. Std of Reward: 7.722. Training.
+2026-12-02 15:40:16 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3860000. Time Elapsed: 16136.921 s Mean Reward: 41.063. Std of Reward: 8.740. Training.
+2026-12-02 15:41:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3870000. Time Elapsed: 16224.620 s Mean Reward: 40.259. Std of Reward: 11.552. Training.
+2026-12-02 15:42:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3880000. Time Elapsed: 16290.653 s Mean Reward: 42.010. Std of Reward: 6.898. Training.
+2026-12-02 15:44:08 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3890000. Time Elapsed: 16369.043 s Mean Reward: 39.071. Std of Reward: 11.750. Training.
+2026-12-02 15:45:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3900000. Time Elapsed: 16434.379 s Mean Reward: 34.723. Std of Reward: 13.068. Training.
+2026-12-02 15:46:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3910000. Time Elapsed: 16506.570 s Mean Reward: 38.268. Std of Reward: 11.885. Training.
+2026-12-02 15:47:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3920000. Time Elapsed: 16574.839 s Mean Reward: 37.234. Std of Reward: 12.737. Training.
+2026-12-02 15:48:47 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3930000. Time Elapsed: 16648.441 s Mean Reward: 38.600. Std of Reward: 9.907. Training.
+2026-12-02 15:50:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3940000. Time Elapsed: 16725.930 s Mean Reward: 33.123. Std of Reward: 13.454. Training.
+2026-12-02 15:51:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3950000. Time Elapsed: 16802.358 s Mean Reward: 34.005. Std of Reward: 11.476. Training.
+2026-12-02 15:52:42 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3960000. Time Elapsed: 16883.366 s Mean Reward: 32.647. Std of Reward: 11.150. Training.
+2026-12-02 15:54:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3970000. Time Elapsed: 16970.843 s Mean Reward: 32.487. Std of Reward: 14.056. Training.
+2026-12-02 15:55:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3980000. Time Elapsed: 17048.557 s Mean Reward: 32.494. Std of Reward: 8.775. Training.
+2026-12-02 15:56:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 3990000. Time Elapsed: 17124.483 s Mean Reward: 40.862. Std of Reward: 7.997. Training.
+2026-12-02 15:58:06 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4000000. Time Elapsed: 17207.554 s Mean Reward: 38.061. Std of Reward: 14.457. Training.
+2026-12-02 15:59:17 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4010000. Time Elapsed: 17278.117 s Mean Reward: 32.063. Std of Reward: 17.708. Training.
+2026-12-02 16:00:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4020000. Time Elapsed: 17345.489 s Mean Reward: 34.678. Std of Reward: 14.296. Training.
+2026-12-02 16:01:45 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4030000. Time Elapsed: 17425.999 s Mean Reward: 40.441. Std of Reward: 8.419. Training.
+2026-12-02 16:02:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4040000. Time Elapsed: 17498.366 s Mean Reward: 38.418. Std of Reward: 14.883. Training.
+2026-12-02 16:04:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4050000. Time Elapsed: 17566.791 s Mean Reward: 35.575. Std of Reward: 14.192. Training.
+2026-12-02 16:05:09 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4060000. Time Elapsed: 17630.609 s Mean Reward: 39.266. Std of Reward: 7.954. Training.
+2026-12-02 16:06:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4070000. Time Elapsed: 17708.000 s Mean Reward: 39.075. Std of Reward: 9.164. Training.
+2026-12-02 16:07:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4080000. Time Elapsed: 17778.007 s Mean Reward: 39.472. Std of Reward: 4.275. Training.
+2026-12-02 16:08:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4090000. Time Elapsed: 17847.494 s Mean Reward: 36.481. Std of Reward: 8.991. Training.
+2026-12-02 16:09:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4100000. Time Elapsed: 17915.231 s Mean Reward: 38.575. Std of Reward: 13.212. Training.
+2026-12-02 16:10:55 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 16:11:10 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4110000. Time Elapsed: 17991.395 s Mean Reward: 35.427. Std of Reward: 13.099. Training.
+2026-12-02 16:12:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4120000. Time Elapsed: 18065.475 s Mean Reward: 35.839. Std of Reward: 9.317. Training.
+2026-12-02 16:13:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4130000. Time Elapsed: 18133.238 s Mean Reward: 31.066. Std of Reward: 10.826. Training.
+2026-12-02 16:14:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4140000. Time Elapsed: 18200.938 s Mean Reward: 31.857. Std of Reward: 14.640. Training.
+2026-12-02 16:15:54 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4150000. Time Elapsed: 18275.680 s Mean Reward: 43.708. Std of Reward: 7.381. Training.
+2026-12-02 16:17:03 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4160000. Time Elapsed: 18344.343 s Mean Reward: 36.744. Std of Reward: 11.735. Training.
+2026-12-02 16:18:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4170000. Time Elapsed: 18412.074 s Mean Reward: 43.337. Std of Reward: 13.791. Training.
+2026-12-02 16:19:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4180000. Time Elapsed: 18476.748 s Mean Reward: 35.337. Std of Reward: 14.846. Training.
+2026-12-02 16:20:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4190000. Time Elapsed: 18552.496 s Mean Reward: 44.675. Std of Reward: 11.072. Training.
+2026-12-02 16:21:29 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4200000. Time Elapsed: 18610.733 s Mean Reward: 41.725. Std of Reward: 6.952. Training.
+2026-12-02 16:22:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4210000. Time Elapsed: 18678.565 s Mean Reward: 33.946. Std of Reward: 12.999. Training.
+2026-12-02 16:23:48 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4220000. Time Elapsed: 18749.488 s Mean Reward: 41.737. Std of Reward: 12.896. Training.
+2026-12-02 16:24:55 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4230000. Time Elapsed: 18816.481 s Mean Reward: 44.294. Std of Reward: 5.463. Training.
+2026-12-02 16:26:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4240000. Time Elapsed: 18888.131 s Mean Reward: 40.180. Std of Reward: 8.409. Training.
+2026-12-02 16:27:23 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4250000. Time Elapsed: 18964.115 s Mean Reward: 42.978. Std of Reward: 8.310. Training.
+2026-12-02 16:28:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4260000. Time Elapsed: 19020.248 s Mean Reward: 37.167. Std of Reward: 14.243. Training.
+2026-12-02 16:29:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4270000. Time Elapsed: 19082.980 s Mean Reward: 39.964. Std of Reward: 13.730. Training.
+2026-12-02 16:30:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4280000. Time Elapsed: 19152.056 s Mean Reward: 40.116. Std of Reward: 9.695. Training.
+2026-12-02 16:31:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4290000. Time Elapsed: 19211.599 s Mean Reward: 45.893. Std of Reward: 8.958. Training.
+2026-12-02 16:32:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4300000. Time Elapsed: 19274.081 s Mean Reward: 35.839. Std of Reward: 11.904. Training.
+2026-12-02 16:33:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4310000. Time Elapsed: 19337.827 s Mean Reward: 45.899. Std of Reward: 8.830. Training.
+2026-12-02 16:34:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4320000. Time Elapsed: 19401.776 s Mean Reward: 47.829. Std of Reward: 7.965. Training.
+2026-12-02 16:35:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4330000. Time Elapsed: 19461.276 s Mean Reward: 39.188. Std of Reward: 12.540. Training.
+2026-12-02 16:36:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4340000. Time Elapsed: 19522.095 s Mean Reward: 37.971. Std of Reward: 14.955. Training.
+2026-12-02 16:37:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4350000. Time Elapsed: 19599.781 s Mean Reward: 36.500. Std of Reward: 13.189. Training.
+2026-12-02 16:38:56 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4360000. Time Elapsed: 19657.519 s Mean Reward: 36.091. Std of Reward: 14.512. Training.
+2026-12-02 16:39:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4370000. Time Elapsed: 19719.355 s Mean Reward: 33.940. Std of Reward: 15.071. Training.
+2026-12-02 16:41:02 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4380000. Time Elapsed: 19783.536 s Mean Reward: 39.619. Std of Reward: 11.536. Training.
+2026-12-02 16:42:07 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4390000. Time Elapsed: 19847.885 s Mean Reward: 28.765. Std of Reward: 7.727. Training.
+2026-12-02 16:43:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4400000. Time Elapsed: 19916.775 s Mean Reward: 34.250. Std of Reward: 6.946. Training.
+2026-12-02 16:44:19 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4410000. Time Elapsed: 19980.437 s Mean Reward: 42.569. Std of Reward: 9.584. Training.
+2026-12-02 16:45:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4420000. Time Elapsed: 20042.928 s Mean Reward: 38.131. Std of Reward: 12.186. Training.
+2026-12-02 16:46:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4430000. Time Elapsed: 20112.019 s Mean Reward: 39.248. Std of Reward: 11.905. Training.
+2026-12-02 16:47:36 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4440000. Time Elapsed: 20177.681 s Mean Reward: 33.297. Std of Reward: 15.957. Training.
+2026-12-02 16:48:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4450000. Time Elapsed: 20236.452 s Mean Reward: 38.488. Std of Reward: 14.853. Training.
+2026-12-02 16:49:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4460000. Time Elapsed: 20301.851 s Mean Reward: 38.442. Std of Reward: 14.171. Training.
+2026-12-02 16:50:44 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4470000. Time Elapsed: 20365.549 s Mean Reward: 41.598. Std of Reward: 9.985. Training.
+2026-12-02 16:51:51 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4480000. Time Elapsed: 20432.039 s Mean Reward: 38.895. Std of Reward: 9.434. Training.
+2026-12-02 16:53:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4490000. Time Elapsed: 20501.327 s Mean Reward: 36.489. Std of Reward: 15.532. Training.
+2026-12-02 16:54:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4500000. Time Elapsed: 20572.691 s Mean Reward: 37.033. Std of Reward: 13.295. Training.
+2026-12-02 16:55:08 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 16:55:22 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4510000. Time Elapsed: 20643.766 s Mean Reward: 37.562. Std of Reward: 13.680. Training.
+2026-12-02 16:56:32 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4520000. Time Elapsed: 20713.199 s Mean Reward: 33.203. Std of Reward: 14.929. Training.
+2026-12-02 16:57:43 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4530000. Time Elapsed: 20784.608 s Mean Reward: 39.108. Std of Reward: 5.530. Training.
+2026-12-02 16:58:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4540000. Time Elapsed: 20851.794 s Mean Reward: 37.025. Std of Reward: 11.604. Training.
+2026-12-02 16:59:58 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4550000. Time Elapsed: 20918.869 s Mean Reward: 37.463. Std of Reward: 14.742. Training.
+2026-12-02 17:01:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4560000. Time Elapsed: 20992.285 s Mean Reward: 35.529. Std of Reward: 12.995. Training.
+2026-12-02 17:02:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4570000. Time Elapsed: 21062.501 s Mean Reward: 43.174. Std of Reward: 8.883. Training.
+2026-12-02 17:03:40 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4580000. Time Elapsed: 21141.679 s Mean Reward: 33.612. Std of Reward: 13.919. Training.
+2026-12-02 17:05:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4590000. Time Elapsed: 21256.714 s Mean Reward: 39.901. Std of Reward: 11.852. Training.
+2026-12-02 17:07:30 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4600000. Time Elapsed: 21371.308 s Mean Reward: 39.328. Std of Reward: 10.699. Training.
+2026-12-02 17:09:26 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4610000. Time Elapsed: 21486.981 s Mean Reward: 41.955. Std of Reward: 12.206. Training.
+2026-12-02 17:11:08 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4620000. Time Elapsed: 21589.009 s Mean Reward: 42.452. Std of Reward: 7.753. Training.
+2026-12-02 17:12:57 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4630000. Time Elapsed: 21698.680 s Mean Reward: 33.673. Std of Reward: 16.087. Training.
+2026-12-02 17:14:50 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4640000. Time Elapsed: 21811.620 s Mean Reward: 45.122. Std of Reward: 7.704. Training.
+2026-12-02 17:16:41 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4650000. Time Elapsed: 21922.294 s Mean Reward: 31.300. Std of Reward: 20.724. Training.
+2026-12-02 17:18:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4660000. Time Elapsed: 22028.696 s Mean Reward: 40.800. Std of Reward: 9.022. Training.
+2026-12-02 17:20:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4670000. Time Elapsed: 22149.289 s Mean Reward: 30.868. Std of Reward: 11.938. Training.
+2026-12-02 17:22:23 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4680000. Time Elapsed: 22263.964 s Mean Reward: 38.095. Std of Reward: 13.971. Training.
+2026-12-02 17:24:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4690000. Time Elapsed: 22376.705 s Mean Reward: 24.284. Std of Reward: 14.549. Training.
+2026-12-02 17:26:05 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4700000. Time Elapsed: 22486.534 s Mean Reward: 36.755. Std of Reward: 16.353. Training.
+2026-12-02 17:27:56 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4710000. Time Elapsed: 22597.384 s Mean Reward: 38.932. Std of Reward: 9.976. Training.
+2026-12-02 17:29:45 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4720000. Time Elapsed: 22706.410 s Mean Reward: 39.979. Std of Reward: 13.720. Training.
+2026-12-02 17:31:35 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4730000. Time Elapsed: 22816.481 s Mean Reward: 31.910. Std of Reward: 16.654. Training.
+2026-12-02 17:33:27 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4740000. Time Elapsed: 22928.063 s Mean Reward: 36.052. Std of Reward: 9.880. Training.
+2026-12-02 17:35:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4750000. Time Elapsed: 23036.264 s Mean Reward: 38.311. Std of Reward: 8.286. Training.
+2026-12-02 17:37:06 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4760000. Time Elapsed: 23147.358 s Mean Reward: 40.002. Std of Reward: 15.895. Training.
+2026-12-02 17:39:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4770000. Time Elapsed: 23261.291 s Mean Reward: 29.285. Std of Reward: 14.083. Training.
+2026-12-02 17:40:49 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4780000. Time Elapsed: 23370.028 s Mean Reward: 41.274. Std of Reward: 7.736. Training.
+2026-12-02 17:42:38 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4790000. Time Elapsed: 23479.792 s Mean Reward: 36.434. Std of Reward: 15.365. Training.
+2026-12-02 17:44:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4800000. Time Elapsed: 23592.691 s Mean Reward: 41.225. Std of Reward: 7.258. Training.
+2026-12-02 17:46:25 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4810000. Time Elapsed: 23706.784 s Mean Reward: 39.631. Std of Reward: 13.443. Training.
+2026-12-02 17:48:21 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4820000. Time Elapsed: 23822.290 s Mean Reward: 38.779. Std of Reward: 15.132. Training.
+2026-12-02 17:50:20 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4830000. Time Elapsed: 23941.645 s Mean Reward: 36.014. Std of Reward: 12.600. Training.
+2026-12-02 17:52:12 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4840000. Time Elapsed: 24053.733 s Mean Reward: 41.985. Std of Reward: 16.687. Training.
+2026-12-02 17:53:59 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4850000. Time Elapsed: 24160.536 s Mean Reward: 34.726. Std of Reward: 13.172. Training.
+2026-12-02 17:55:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4860000. Time Elapsed: 24267.667 s Mean Reward: 43.577. Std of Reward: 11.497. Training.
+2026-12-02 17:57:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4870000. Time Elapsed: 24387.235 s Mean Reward: 40.105. Std of Reward: 13.812. Training.
+2026-12-02 17:59:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4880000. Time Elapsed: 24506.956 s Mean Reward: 47.502. Std of Reward: 5.166. Training.
+2026-12-02 18:01:33 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4890000. Time Elapsed: 24614.200 s Mean Reward: 36.422. Std of Reward: 15.474. Training.
+2026-12-02 18:03:15 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4900000. Time Elapsed: 24716.679 s Mean Reward: 43.262. Std of Reward: 12.264. Training.
+2026-12-02 18:04:50 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 18:05:14 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4910000. Time Elapsed: 24835.527 s Mean Reward: 41.302. Std of Reward: 8.751. Training.
+2026-12-02 18:07:24 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4920000. Time Elapsed: 24965.754 s Mean Reward: 45.176. Std of Reward: 9.631. Training.
+2026-12-02 18:08:23 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+2026-12-02 18:08:23 INFO [trainer_controller.py:116] Learning was interrupted. Please wait while the graph is generated.
+2026-12-02 18:08:23 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 18:08:23 INFO [model_serialization.py:221] List of nodes to export for brain :Hummingbird?team=0
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	is_continuous_control
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	version_number
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	memory_size
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	action_output_shape
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	action
+2026-12-02 18:08:23 INFO [model_serialization.py:223] 	action_probs
+2026-12-02 18:08:24 INFO [model_serialization.py:76] Exported ./models/ppo_baseline_s3/Hummingbird.nn file
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+Converting ./models/ppo_baseline_s3/Hummingbird/frozen_graph_def.pb to ./models/ppo_baseline_s3/Hummingbird.nn
+IGNORED: Shape unknown layer
+IGNORED: StopGradient unknown layer
+GLOBALS: 'is_continuous_control', 'version_number', 'memory_size', 'action_output_shape'
+IN: 'vector_observation': [-1, 1, 1, 46] => 'policy/main_graph_0/hidden_0/BiasAdd'
+OUT: 'action', 'action_probs'
+DONE: wrote ./models/ppo_baseline_s3/Hummingbird.nn file.
+=== finished rc=0 2026-12-02 18:08:25
+########## PART 3: ppo_baseline_s3_resume.log ##########
+START 2026-12-02 19:13:07
+=== attempt 1 19:13:07
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-02 19:14:04 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-02 19:14:14 INFO [environment.py:111] Connected to Unity environment with package version 1.0.2-preview and communication version 1.0.0
+2026-12-02 19:14:15 INFO [environment.py:342] Connected new brain:
+Hummingbird?team=0
+2026-12-02 19:14:16 INFO [stats.py:130] Hyperparameters for behavior name ppo_baseline_s3_Hummingbird: 
+	trainer:	ppo
+	batch_size:	2048
+	beta:	0.005
+	buffer_size:	20480
+	epsilon:	0.2
+	hidden_units:	256
+	lambd:	0.95
+	learning_rate:	0.0003
+	learning_rate_schedule:	linear
+	max_steps:	5.0e6
+	memory_size:	128
+	normalize:	False
+	num_epoch:	3
+	num_layers:	2
+	time_horizon:	128
+	sequence_length:	64
+	summary_freq:	10000
+	use_recurrent:	False
+	vis_encode_type:	simple
+	reward_signals:	
+	  extrinsic:	
+	    strength:	1.0
+	    gamma:	0.99
+	summary_path:	ppo_baseline_s3_Hummingbird
+	model_path:	./models/ppo_baseline_s3/Hummingbird
+	keep_checkpoints:	5
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:274: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=tf.initializers.variance_scaling(1.0),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:118: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  reuse=tf.AUTO_REUSE,
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:638: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  value = tf.layers.dense(hidden_input, 1, name="{}_value".format(name))
+2026-12-02 19:14:21 INFO [tf_policy.py:118] Loading model for brain Hummingbird?team=0 from ./models/ppo_baseline_s3/Hummingbird.
+2026-12-02 19:14:21 INFO [tf_policy.py:148] Resuming training from step 4924096.
+2026-12-02 19:16:23 INFO [stats.py:120] ppo_baseline_s3_Hummingbird: Step: 4930000. No episode was completed since last summary. Training.
+2026-12-02 19:19:31 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4940000. Time Elapsed: 344.564 s Mean Reward: 42.466. Std of Reward: 10.117. Training.
+2026-12-02 19:22:46 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4950000. Time Elapsed: 539.440 s Mean Reward: 42.808. Std of Reward: 8.538. Training.
+2026-12-02 19:26:13 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4960000. Time Elapsed: 746.191 s Mean Reward: 48.312. Std of Reward: 7.736. Training.
+2026-12-02 19:29:28 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4970000. Time Elapsed: 941.161 s Mean Reward: 44.602. Std of Reward: 5.691. Training.
+2026-12-02 19:32:37 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4980000. Time Elapsed: 1130.128 s Mean Reward: 37.327. Std of Reward: 11.858. Training.
+2026-12-02 19:36:00 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 4990000. Time Elapsed: 1332.819 s Mean Reward: 44.444. Std of Reward: 9.992. Training.
+2026-12-02 19:39:11 INFO [stats.py:111] ppo_baseline_s3_Hummingbird: Step: 5000000. Time Elapsed: 1523.627 s Mean Reward: 36.701. Std of Reward: 8.882. Training.
+2026-12-02 19:39:11 INFO [trainer_controller.py:112] Saved Model
+2026-12-02 19:39:12 INFO [model_serialization.py:221] List of nodes to export for brain :Hummingbird?team=0
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	is_continuous_control
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	version_number
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	memory_size
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	action_output_shape
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	action
+2026-12-02 19:39:12 INFO [model_serialization.py:223] 	action_probs
+2026-12-02 19:39:12 INFO [model_serialization.py:76] Exported ./models/ppo_baseline_s3/Hummingbird.nn file
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+Converting ./models/ppo_baseline_s3/Hummingbird/frozen_graph_def.pb to ./models/ppo_baseline_s3/Hummingbird.nn
+IGNORED: Shape unknown layer
+IGNORED: StopGradient unknown layer
+GLOBALS: 'is_continuous_control', 'version_number', 'memory_size', 'action_output_shape'
+IN: 'vector_observation': [-1, 1, 1, 46] => 'policy/main_graph_0/hidden_0/BiasAdd'
+OUT: 'action', 'action_probs'
+DONE: wrote ./models/ppo_baseline_s3/Hummingbird.nn file.
+=== finished rc=0 2026-12-02 19:39:15
