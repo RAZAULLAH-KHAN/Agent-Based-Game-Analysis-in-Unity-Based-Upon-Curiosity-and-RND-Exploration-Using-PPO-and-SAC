@@ -131,26 +131,32 @@ Open http://localhost:6006 to view the cumulative reward and other training curv
 
 ## Training Results — Condition 4 (SAC Baseline, in progress)
 
-**Seed 1 of 3 complete.** SAC uses the same shared settings as the PPO baseline (5M steps, 2 × 256 network, gamma 0.99, time horizon 128, extrinsic reward only); configuration: [`config/sac_baseline.yaml`](config/sac_baseline.yaml).
+**Seeds 1 and 2 of 3 complete.** SAC uses the same shared settings as the PPO baseline (5M steps, 2 × 256 network, gamma 0.99, time horizon 128, extrinsic reward only); configuration: [`config/sac_baseline.yaml`](config/sac_baseline.yaml).
 
 | Run ID | Seed | Steps | Training Time | Mean Reward (Last 500k) | Peak 10k Mean | Model | Report |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | `sac_baseline_s1` | 1 | 5,000,000 | 13.57 h (48,838 s, 2 parts) | 39.70 ± 3.11 | 47.688 | [`Hummingbird.nn`](models/sac_baseline_s1/Hummingbird.nn) | [Seed 1 Report](docs/Training_Reports/SAC_Baseline_Seed1_Training_Report.pdf) |
+| `sac_baseline_s2` | 2 | 5,000,000 | 13.27 h (47,772 s) | 49.66 ± 2.46 | 53.977 | [`Hummingbird.nn`](models/sac_baseline_s2/Hummingbird.nn) | [Seed 2 Report](docs/Training_Reports/SAC_Baseline_Seed2_Training_Report.pdf) |
+| **Mean (2 seeds)** | | | | **44.68 ± 7.04** | | | |
 
-**First PPO vs SAC comparison (SAC seed 1 only):**
+**PPO vs SAC comparison (SAC seeds 1 and 2):**
 
-| | PPO baseline (3 seeds) | SAC baseline (seed 1) |
+| | PPO baseline (3 seeds) | SAC baseline (2 seeds) |
 | :--- | :---: | :---: |
-| Mean reward, last 500k steps | 38.54 ± 1.56 | 39.70 |
-| Reward first reaches 10 | 0.74M / 1.74M / 1.39M steps | 3.29M steps |
-| Reward first reaches 30 | 1.08M / 2.11M / 1.74M steps | 3.68M steps |
-| Training time (Unity Editor) | 5.20 / 8.39 / 10.25 h | 13.57 h |
+| Mean reward, last 500k steps | 38.54 ± 1.56 | 44.68 ± 7.04 |
+| Per-seed last-500k mean | 39.97 / 36.89 / 38.77 | 39.70 / 49.66 |
+| Reward first reaches 10 | 0.74M / 1.74M / 1.39M steps | 3.29M / 1.05M steps |
+| Reward first reaches 30 | 1.08M / 2.11M / 1.74M steps | 3.68M / 1.47M steps |
+| Peak 10k mean reward | 50.78 / 46.72 / 48.31 | 47.69 / 53.98 |
+| Training time (Unity Editor) | 5.20 / 8.39 / 10.25 h | 13.57 / 13.27 h |
 
-SAC needed about 2 million more steps than PPO before it started collecting nectar, but then reached the same final reward level. Seeds 2 and 3 are needed before a final conclusion.
+SAC seed 2 started learning about 2 million steps earlier than seed 1 and reached the highest reward of any baseline run so far (49.66 over the last 500k steps). With two seeds, SAC has a higher mean reward than PPO but much larger seed-to-seed variation (std 7.04 vs 1.56). Seed 3 is needed before a final conclusion.
 
 - **Evidence Pack (log, stats, curves, SAC losses, speed, comparison):** [`docs/Evidence_FN-05/`](docs/Evidence_FN-05/)
 
-![PPO vs SAC Baseline Reward](docs/Evidence_FN-05/07_ppo_vs_sac_baseline_reward.png)
+![PPO vs SAC Baseline Reward (2 SAC seeds)](docs/Evidence_FN-05/16_ppo_vs_sac_baseline_reward_2seeds.png)
+
+![SAC Seed 1 vs Seed 2](docs/Evidence_FN-05/15_sac_seed1_vs_seed2_reward.png)
 
 ---
 
@@ -165,7 +171,7 @@ SAC needed about 2 million more steps than PPO before it started collecting nect
 | FN-02 | Hummingbirds 3D flight arena & flower setup | ✅ Done |
 | FN-03 | Agent observations, continuous actions & keyboard testing | ✅ Done |
 | FN-04 | Python bridge connection & first PPO baseline training run (PPO baseline **38.54 ± 1.56** over 3 seeds) | ✅ Done |
-| FN-05 | SAC baseline & side-by-side comparison (SAC seed 1 done: **39.70**; seeds 2–3 next) | 🟡 In progress |
+| FN-05 | SAC baseline & side-by-side comparison (SAC seeds 1–2 done: **44.68 ± 7.04**; seed 3 next) | 🟡 In progress |
 | FN-06 | Intrinsic Curiosity Module (ICM) integration & tuning | ⏳ Planned |
 
 ---
