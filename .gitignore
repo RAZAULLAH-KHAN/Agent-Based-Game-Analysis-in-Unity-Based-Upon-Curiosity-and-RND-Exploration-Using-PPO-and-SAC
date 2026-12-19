@@ -33,3 +33,5 @@ models/**/checkpoint
 models/**/*.ckpt.*
 models/**/raw_graph_def.pb
 models/**/frozen_graph_def.pb
+# SAC replay buffer saved for pause/resume (hundreds of MB)
+models/**/last_replay_buffer.hdf5

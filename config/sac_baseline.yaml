@@ -1,0 +1,33 @@
+# Condition 4: SAC baseline (extrinsic reward only)
+# Shared settings are kept identical to the PPO baseline (config/trainer_config.yaml):
+# 5M steps, 2 x 256 network, gamma 0.99, time_horizon 128, summary every 10k steps.
+default:
+    trainer: sac
+    batch_size: 256
+    buffer_size: 500000
+    buffer_init_steps: 0
+    hidden_units: 256
+    init_entcoef: 0.5
+    learning_rate: 3.0e-4
+    learning_rate_schedule: constant
+    max_steps: 5.0e6
+    memory_size: 128
+    normalize: false
+    num_layers: 2
+    time_horizon: 128
+    sequence_length: 64
+    steps_per_update: 10
+    # save the replay buffer at every checkpoint/pause so a resumed run
+    # continues with its full experience memory (does not change learning)
+    save_replay_buffer: true
+    summary_freq: 10000
+    tau: 0.005
+    use_recurrent: false
+    vis_encode_type: simple
+    reward_signals:
+        extrinsic:
+            strength: 1.0
+            gamma: 0.99
+
+Hummingbird:
+    trainer: sac
