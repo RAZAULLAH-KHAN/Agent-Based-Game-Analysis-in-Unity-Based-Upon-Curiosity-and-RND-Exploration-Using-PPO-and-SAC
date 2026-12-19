@@ -1,0 +1,26 @@
+SAC baseline (Condition 4), run sac_baseline_s2, seed 2
+Config: config/sac_baseline.yaml (same as seed 1: batch 256, buffer 500000, hidden 2x256, lr 3e-4, init_entcoef 0.5, tau 0.005, steps_per_update 10, time_horizon 128, gamma 0.99, max_steps 5e6, extrinsic only)
+Environment: Training.unity in Unity Editor (8 FloatingIslands), mlagents 0.16.1, TensorFlow 2.11.0, Python 3.7.9
+Trained in one continuous run: 2026-12-19 12:24 - 2026-12-20 01:40 (no resume).
+Slow period around 22:10-23:30 (up to 355 s per 10k) while the Unity window was in the background; speed returned to normal after.
+Total training time: 47772 s = 13.27 h
+Average speed: 95.5 s per 10k steps (median 81.4 s)
+First non-zero mean reward at step 10000; >=10 at 1050000; >=30 at 1470000
+Max mean reward (per 10k summary): 53.977 at step 4860000
+Mean reward over last 500k steps: 49.66 (std across summaries 2.46)
+Exported model: models/sac_baseline_s2/Hummingbird.nn
+
+Checkpoints:
+    10000        81 s  reward   0.119  (std 0.315)
+   100000       582 s  reward  -4.000  (std 5.056)
+   250000      1696 s  reward  -0.167  (std 0.471)
+   500000      3275 s  reward  -0.750  (std 1.000)
+  1000000      7478 s  reward   6.234  (std 3.612)
+  1500000     12826 s  reward  29.579  (std 11.816)
+  2000000     17042 s  reward  41.209  (std 5.728)
+  2500000     22599 s  reward  41.872  (std 3.591)
+  3000000     27099 s  reward  39.161  (std 7.032)
+  3500000     31031 s  reward  51.706  (std 2.967)
+  4000000     34906 s  reward  48.988  (std 2.886)
+  4500000     42246 s  reward  48.334  (std 4.704)
+  5000000     47772 s  reward  50.968  (std 3.722)

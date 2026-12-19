@@ -1,0 +1,940 @@
+##### SAC baseline seed 2: 19 Dec 2026 12:24 - 20 Dec 2026 01:40, one continuous run (no resume) #####
+START 2026-12-19 12:16:04
+CONFIG config/sac_baseline.yaml
+=== attempt 1 12:16:05
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:16:17 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:17:17 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 2 12:17:20
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:17:27 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:18:27 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 3 12:18:30
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:18:37 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:19:37 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 4 12:19:40
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:19:47 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:20:47 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 5 12:20:51
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:20:57 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:21:57 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 6 12:22:01
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:22:07 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:23:07 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 7 12:23:11
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:23:17 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:24:17 INFO [subprocess_env_manager.py:191] UnityEnvironment worker 0: environment stopping.
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 193, in _run_module_as_main
+    "__main__", mod_spec)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "D:\venvs\fyp37\Scripts\mlagents-learn.exe\__main__.py", line 7, in <module>
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 554, in main
+    run_cli(parse_command_line())
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 550, in run_cli
+    run_training(run_seed, options)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\learn.py", line 407, in run_training
+    tc.start_learning(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 223, in start_learning
+    self._reset_env(env_manager)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents_envs\timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\trainer_controller.py", line 154, in _reset_env
+    env.reset(config=sampled_reset_param)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\env_manager.py", line 67, in reset
+    self.first_step_infos = self._reset_env(config)
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 295, in _reset_env
+    ew.previous_step = EnvironmentStep(ew.recv().payload, ew.worker_id, {}, {})
+  File "D:\venvs\fyp37\lib\site-packages\mlagents\trainers\subprocess_env_manager.py", line 92, in recv
+    raise env_exception
+mlagents_envs.exception.UnityTimeOutException: The Unity environment took too long to respond. Make sure that :
+	 The environment does not need user interaction to launch
+	 The Agents are linked to the appropriate Brains
+	 The environment and the Python interface have compatible versions.
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+=== attempt 8 12:24:21
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From D:\venvs\fyp37\lib\site-packages\tensorflow\python\compat\v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+2026-12-19 12:24:27 INFO [environment.py:201] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+2026-12-19 12:24:52 INFO [environment.py:111] Connected to Unity environment with package version 1.0.2-preview and communication version 1.0.0
+2026-12-19 12:24:52 INFO [environment.py:342] Connected new brain:
+Hummingbird?team=0
+2026-12-19 12:24:52 INFO [stats.py:130] Hyperparameters for behavior name sac_baseline_s2_Hummingbird: 
+	trainer:	sac
+	batch_size:	256
+	buffer_size:	500000
+	buffer_init_steps:	0
+	hidden_units:	256
+	init_entcoef:	0.5
+	learning_rate:	0.0003
+	learning_rate_schedule:	constant
+	max_steps:	5.0e6
+	memory_size:	128
+	normalize:	False
+	num_layers:	2
+	time_horizon:	128
+	sequence_length:	64
+	steps_per_update:	10
+	save_replay_buffer:	True
+	summary_freq:	10000
+	tau:	0.005
+	use_recurrent:	False
+	vis_encode_type:	simple
+	reward_signals:	
+	  extrinsic:	
+	    strength:	1.0
+	    gamma:	0.99
+	summary_path:	sac_baseline_s2_Hummingbird
+	model_path:	./models/sac_baseline_s2/Hummingbird
+	keep_checkpoints:	5
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\models.py:274: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=tf.initializers.variance_scaling(1.0),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:118: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  reuse=tf.AUTO_REUSE,
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\distributions.py:128: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  kernel_initializer=ModelUtils.scaled_init(0.01),
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\sac\network.py:102: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  value = tf.layers.dense(hidden_input, 1, name="{}_value".format(name))
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\sac\network.py:247: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  _q1 = tf.layers.dense(q1_hidden, num_outputs, name="{}_q1".format(name))
+D:\venvs\fyp37\lib\site-packages\mlagents\trainers\sac\network.py:266: UserWarning: `tf.layers.dense` is deprecated and will be removed in a future version. Please use `tf.keras.layers.Dense` instead.
+  _q2 = tf.layers.dense(q2_hidden, num_outputs, name="{}_q2".format(name))
+2026-12-19 12:25:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 10000. Time Elapsed: 80.636 s Mean Reward: 0.119. Std of Reward: 0.315. Training.
+2026-12-19 12:26:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 20000. Time Elapsed: 128.299 s Mean Reward: -0.875. Std of Reward: 2.315. Training.
+2026-12-19 12:27:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 30000. Time Elapsed: 177.922 s Mean Reward: -1.625. Std of Reward: 4.299. Training.
+2026-12-19 12:28:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 40000. Time Elapsed: 251.297 s Mean Reward: -2.667. Std of Reward: 6.730. Training.
+2026-12-19 12:29:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 50000. Time Elapsed: 304.513 s Mean Reward: -2.222. Std of Reward: 2.518. Training.
+2026-12-19 12:30:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 60000. Time Elapsed: 358.306 s Mean Reward: -2.750. Std of Reward: 7.276. Training.
+2026-12-19 12:31:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 70000. Time Elapsed: 428.737 s Mean Reward: -0.375. Std of Reward: 0.820. Training.
+2026-12-19 12:32:23 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 80000. Time Elapsed: 478.730 s Mean Reward: -2.433. Std of Reward: 4.057. Training.
+2026-12-19 12:33:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 90000. Time Elapsed: 535.321 s Mean Reward: -2.130. Std of Reward: 3.153. Training.
+2026-12-19 12:34:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 100000. Time Elapsed: 581.763 s Mean Reward: -4.000. Std of Reward: 5.056. Training.
+2026-12-19 12:35:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 110000. Time Elapsed: 646.928 s Mean Reward: -3.062. Std of Reward: 3.712. Training.
+2026-12-19 12:36:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 120000. Time Elapsed: 701.413 s Mean Reward: -4.000. Std of Reward: 5.023. Training.
+2026-12-19 12:37:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 130000. Time Elapsed: 771.147 s Mean Reward: -5.000. Std of Reward: 6.712. Training.
+2026-12-19 12:38:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 140000. Time Elapsed: 821.854 s Mean Reward: -2.312. Std of Reward: 2.597. Training.
+2026-12-19 12:39:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 150000. Time Elapsed: 896.014 s Mean Reward: -4.750. Std of Reward: 3.391. Training.
+2026-12-19 12:40:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 160000. Time Elapsed: 973.696 s Mean Reward: -2.433. Std of Reward: 3.054. Training.
+2026-12-19 12:41:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 170000. Time Elapsed: 1055.112 s Mean Reward: -0.167. Std of Reward: 0.333. Training.
+2026-12-19 12:43:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 180000. Time Elapsed: 1129.279 s Mean Reward: -0.750. Std of Reward: 0.500. Training.
+2026-12-19 12:44:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 190000. Time Elapsed: 1216.011 s Mean Reward: -2.201. Std of Reward: 1.719. Training.
+2026-12-19 12:45:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 200000. Time Elapsed: 1288.089 s Mean Reward: -1.467. Std of Reward: 1.698. Training.
+2026-12-19 12:47:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 210000. Time Elapsed: 1377.237 s Mean Reward: -0.752. Std of Reward: 1.258. Training.
+2026-12-19 12:48:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 220000. Time Elapsed: 1474.562 s Mean Reward: 0.500. Std of Reward: 1.173. Training.
+2026-12-19 12:50:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 230000. Time Elapsed: 1545.669 s Mean Reward: -0.375. Std of Reward: 0.696. Training.
+2026-12-19 12:51:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 240000. Time Elapsed: 1620.842 s Mean Reward: -0.169. Std of Reward: 0.900. Training.
+2026-12-19 12:52:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 250000. Time Elapsed: 1695.911 s Mean Reward: -0.167. Std of Reward: 0.471. Training.
+2026-12-19 12:53:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 260000. Time Elapsed: 1762.505 s Mean Reward: -0.451. Std of Reward: 1.032. Training.
+2026-12-19 12:54:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 270000. Time Elapsed: 1815.251 s Mean Reward: -1.250. Std of Reward: 1.500. Training.
+2026-12-19 12:55:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 280000. Time Elapsed: 1881.020 s Mean Reward: -0.067. Std of Reward: 0.170. Training.
+2026-12-19 12:56:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 290000. Time Elapsed: 1928.631 s Mean Reward: -1.111. Std of Reward: 1.776. Training.
+2026-12-19 12:57:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 300000. Time Elapsed: 1997.134 s Mean Reward: -0.812. Std of Reward: 1.321. Training.
+2026-12-19 12:58:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 310000. Time Elapsed: 2040.086 s Mean Reward: -0.312. Std of Reward: 0.827. Training.
+2026-12-19 12:59:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 320000. Time Elapsed: 2116.536 s Mean Reward: -0.029. Std of Reward: 0.127. Training.
+2026-12-19 13:00:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 330000. Time Elapsed: 2160.977 s Mean Reward: -0.047. Std of Reward: 0.134. Training.
+2026-12-19 13:01:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 340000. Time Elapsed: 2217.499 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 13:02:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 350000. Time Elapsed: 2292.383 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 13:03:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 360000. Time Elapsed: 2350.315 s Mean Reward: 0.093. Std of Reward: 0.783. Training.
+2026-12-19 13:04:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 370000. Time Elapsed: 2417.516 s Mean Reward: -0.056. Std of Reward: 0.157. Training.
+2026-12-19 13:05:49 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 380000. Time Elapsed: 2484.951 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 13:06:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 390000. Time Elapsed: 2545.532 s Mean Reward: -0.674. Std of Reward: 0.977. Training.
+2026-12-19 13:07:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 400000. Time Elapsed: 2612.838 s Mean Reward: -1.233. Std of Reward: 2.081. Training.
+2026-12-19 13:07:57 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 13:08:03 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 13:09:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 410000. Time Elapsed: 2679.936 s Mean Reward: 0.011. Std of Reward: 0.031. Training.
+2026-12-19 13:10:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 420000. Time Elapsed: 2748.530 s Mean Reward: -0.674. Std of Reward: 1.257. Training.
+2026-12-19 13:11:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 430000. Time Elapsed: 2819.894 s Mean Reward: -0.812. Std of Reward: 1.413. Training.
+2026-12-19 13:12:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 440000. Time Elapsed: 2882.641 s Mean Reward: -0.689. Std of Reward: 1.140. Training.
+2026-12-19 13:13:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 450000. Time Elapsed: 2953.399 s Mean Reward: -0.278. Std of Reward: 0.416. Training.
+2026-12-19 13:14:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 460000. Time Elapsed: 3023.393 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 13:15:49 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 470000. Time Elapsed: 3084.467 s Mean Reward: -2.143. Std of Reward: 3.830. Training.
+2026-12-19 13:16:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 480000. Time Elapsed: 3150.795 s Mean Reward: -1.233. Std of Reward: 2.442. Training.
+2026-12-19 13:17:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 490000. Time Elapsed: 3208.857 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-19 13:18:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 500000. Time Elapsed: 3274.964 s Mean Reward: -0.750. Std of Reward: 1.000. Training.
+2026-12-19 13:20:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 510000. Time Elapsed: 3350.396 s Mean Reward: -0.045. Std of Reward: 0.803. Training.
+2026-12-19 13:21:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 520000. Time Elapsed: 3416.171 s Mean Reward: 0.146. Std of Reward: 0.692. Training.
+2026-12-19 13:22:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 530000. Time Elapsed: 3490.781 s Mean Reward: -0.722. Std of Reward: 1.397. Training.
+2026-12-19 13:23:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 540000. Time Elapsed: 3549.178 s Mean Reward: -0.011. Std of Reward: 0.478. Training.
+2026-12-19 13:24:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 550000. Time Elapsed: 3613.852 s Mean Reward: -0.312. Std of Reward: 0.348. Training.
+2026-12-19 13:25:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 560000. Time Elapsed: 3688.152 s Mean Reward: -0.400. Std of Reward: 0.821. Training.
+2026-12-19 13:27:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 570000. Time Elapsed: 3757.548 s Mean Reward: -0.778. Std of Reward: 0.853. Training.
+2026-12-19 13:28:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 580000. Time Elapsed: 3837.540 s Mean Reward: -0.500. Std of Reward: 1.000. Training.
+2026-12-19 13:29:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 590000. Time Elapsed: 3914.020 s Mean Reward: -0.585. Std of Reward: 1.369. Training.
+2026-12-19 13:31:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 600000. Time Elapsed: 3999.581 s Mean Reward: -2.280. Std of Reward: 4.862. Training.
+2026-12-19 13:32:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 610000. Time Elapsed: 4090.514 s Mean Reward: -1.250. Std of Reward: 2.239. Training.
+2026-12-19 13:34:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 620000. Time Elapsed: 4183.315 s Mean Reward: -0.250. Std of Reward: 0.500. Training.
+2026-12-19 13:35:23 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 630000. Time Elapsed: 4258.851 s Mean Reward: -1.188. Std of Reward: 1.171. Training.
+2026-12-19 13:36:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 640000. Time Elapsed: 4353.251 s Mean Reward: -1.263. Std of Reward: 2.051. Training.
+2026-12-19 13:38:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 650000. Time Elapsed: 4441.969 s Mean Reward: -0.053. Std of Reward: 0.519. Training.
+2026-12-19 13:40:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 660000. Time Elapsed: 4537.007 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 13:41:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 670000. Time Elapsed: 4640.321 s Mean Reward: -0.562. Std of Reward: 1.130. Training.
+2026-12-19 13:43:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 680000. Time Elapsed: 4739.528 s Mean Reward: -0.867. Std of Reward: 1.231. Training.
+2026-12-19 13:45:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 690000. Time Elapsed: 4853.411 s Mean Reward: 0.000. Std of Reward: 0.000. Training.
+2026-12-19 13:47:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 700000. Time Elapsed: 4957.079 s Mean Reward: -0.250. Std of Reward: 0.661. Training.
+2026-12-19 13:48:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 710000. Time Elapsed: 5073.425 s Mean Reward: -0.562. Std of Reward: 1.488. Training.
+2026-12-19 13:50:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 720000. Time Elapsed: 5183.071 s Mean Reward: -1.772. Std of Reward: 3.036. Training.
+2026-12-19 13:52:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 730000. Time Elapsed: 5280.853 s Mean Reward: 0.075. Std of Reward: 0.212. Training.
+2026-12-19 13:53:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 740000. Time Elapsed: 5360.122 s Mean Reward: -1.056. Std of Reward: 1.407. Training.
+2026-12-19 13:55:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 750000. Time Elapsed: 5447.823 s Mean Reward: -0.188. Std of Reward: 0.348. Training.
+2026-12-19 13:56:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 760000. Time Elapsed: 5536.755 s Mean Reward: -0.145. Std of Reward: 0.906. Training.
+2026-12-19 13:58:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 770000. Time Elapsed: 5621.155 s Mean Reward: 0.158. Std of Reward: 0.859. Training.
+2026-12-19 13:59:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 780000. Time Elapsed: 5685.947 s Mean Reward: 0.336. Std of Reward: 1.096. Training.
+2026-12-19 14:00:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 790000. Time Elapsed: 5771.823 s Mean Reward: 0.281. Std of Reward: 0.791. Training.
+2026-12-19 14:01:57 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 14:02:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 800000. Time Elapsed: 5859.199 s Mean Reward: 0.548. Std of Reward: 1.425. Training.
+2026-12-19 14:02:06 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 14:03:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 810000. Time Elapsed: 5952.271 s Mean Reward: -1.127. Std of Reward: 2.284. Training.
+2026-12-19 14:04:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 820000. Time Elapsed: 6011.248 s Mean Reward: 0.363. Std of Reward: 0.841. Training.
+2026-12-19 14:06:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 830000. Time Elapsed: 6096.782 s Mean Reward: 1.039. Std of Reward: 1.880. Training.
+2026-12-19 14:07:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 840000. Time Elapsed: 6188.089 s Mean Reward: 0.266. Std of Reward: 0.911. Training.
+2026-12-19 14:08:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 850000. Time Elapsed: 6252.977 s Mean Reward: 1.431. Std of Reward: 1.711. Training.
+2026-12-19 14:09:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 860000. Time Elapsed: 6321.181 s Mean Reward: -0.062. Std of Reward: 0.165. Training.
+2026-12-19 14:10:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 870000. Time Elapsed: 6387.863 s Mean Reward: 0.610. Std of Reward: 1.376. Training.
+2026-12-19 14:12:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 880000. Time Elapsed: 6459.677 s Mean Reward: -0.313. Std of Reward: 1.790. Training.
+2026-12-19 14:13:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 890000. Time Elapsed: 6526.944 s Mean Reward: 1.653. Std of Reward: 3.212. Training.
+2026-12-19 14:14:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 900000. Time Elapsed: 6605.155 s Mean Reward: 2.746. Std of Reward: 2.891. Training.
+2026-12-19 14:15:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 910000. Time Elapsed: 6689.579 s Mean Reward: 3.401. Std of Reward: 3.897. Training.
+2026-12-19 14:17:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 920000. Time Elapsed: 6772.704 s Mean Reward: 4.610. Std of Reward: 2.805. Training.
+2026-12-19 14:18:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 930000. Time Elapsed: 6868.537 s Mean Reward: 4.624. Std of Reward: 3.146. Training.
+2026-12-19 14:20:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 940000. Time Elapsed: 6958.312 s Mean Reward: 5.714. Std of Reward: 2.757. Training.
+2026-12-19 14:21:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 950000. Time Elapsed: 7052.549 s Mean Reward: 3.029. Std of Reward: 2.721. Training.
+2026-12-19 14:23:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 960000. Time Elapsed: 7129.177 s Mean Reward: 2.369. Std of Reward: 4.829. Training.
+2026-12-19 14:24:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 970000. Time Elapsed: 7204.519 s Mean Reward: 2.927. Std of Reward: 4.026. Training.
+2026-12-19 14:26:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 980000. Time Elapsed: 7307.634 s Mean Reward: 7.022. Std of Reward: 2.647. Training.
+2026-12-19 14:27:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 990000. Time Elapsed: 7389.211 s Mean Reward: 5.773. Std of Reward: 4.592. Training.
+2026-12-19 14:29:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1000000. Time Elapsed: 7478.456 s Mean Reward: 6.234. Std of Reward: 3.612. Training.
+2026-12-19 14:30:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1010000. Time Elapsed: 7575.697 s Mean Reward: 8.462. Std of Reward: 3.565. Training.
+2026-12-19 14:32:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1020000. Time Elapsed: 7658.571 s Mean Reward: 5.017. Std of Reward: 4.267. Training.
+2026-12-19 14:33:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1030000. Time Elapsed: 7756.005 s Mean Reward: 8.298. Std of Reward: 2.704. Training.
+2026-12-19 14:35:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1040000. Time Elapsed: 7849.294 s Mean Reward: 8.058. Std of Reward: 3.986. Training.
+2026-12-19 14:36:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1050000. Time Elapsed: 7930.617 s Mean Reward: 13.737. Std of Reward: 6.718. Training.
+2026-12-19 14:38:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1060000. Time Elapsed: 8026.550 s Mean Reward: 12.563. Std of Reward: 3.442. Training.
+2026-12-19 14:40:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1070000. Time Elapsed: 8136.524 s Mean Reward: 10.493. Std of Reward: 5.962. Training.
+2026-12-19 14:41:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1080000. Time Elapsed: 8223.699 s Mean Reward: 12.422. Std of Reward: 8.084. Training.
+2026-12-19 14:43:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1090000. Time Elapsed: 8340.636 s Mean Reward: 13.876. Std of Reward: 5.930. Training.
+2026-12-19 14:45:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1100000. Time Elapsed: 8444.449 s Mean Reward: 11.035. Std of Reward: 6.046. Training.
+2026-12-19 14:47:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1110000. Time Elapsed: 8579.670 s Mean Reward: 8.700. Std of Reward: 5.211. Training.
+2026-12-19 14:49:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1120000. Time Elapsed: 8685.236 s Mean Reward: 6.686. Std of Reward: 16.615. Training.
+2026-12-19 14:50:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1130000. Time Elapsed: 8787.770 s Mean Reward: 11.888. Std of Reward: 9.798. Training.
+2026-12-19 14:52:16 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1140000. Time Elapsed: 8871.433 s Mean Reward: 8.576. Std of Reward: 12.816. Training.
+2026-12-19 14:53:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1150000. Time Elapsed: 8968.467 s Mean Reward: 9.665. Std of Reward: 4.995. Training.
+2026-12-19 14:55:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1160000. Time Elapsed: 9066.466 s Mean Reward: 12.834. Std of Reward: 10.756. Training.
+2026-12-19 14:57:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1170000. Time Elapsed: 9160.755 s Mean Reward: 13.226. Std of Reward: 5.599. Training.
+2026-12-19 14:58:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1180000. Time Elapsed: 9265.608 s Mean Reward: 12.941. Std of Reward: 8.909. Training.
+2026-12-19 15:00:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1190000. Time Elapsed: 9356.066 s Mean Reward: 12.785. Std of Reward: 5.016. Training.
+2026-12-19 15:01:33 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 15:01:51 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1200000. Time Elapsed: 9447.077 s Mean Reward: 12.689. Std of Reward: 7.632. Training.
+2026-12-19 15:01:52 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 15:03:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1210000. Time Elapsed: 9546.663 s Mean Reward: 11.584. Std of Reward: 4.225. Training.
+2026-12-19 15:05:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1220000. Time Elapsed: 9647.507 s Mean Reward: 14.707. Std of Reward: 5.463. Training.
+2026-12-19 15:07:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1230000. Time Elapsed: 9769.446 s Mean Reward: 14.934. Std of Reward: 9.757. Training.
+2026-12-19 15:08:43 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1240000. Time Elapsed: 9859.167 s Mean Reward: 10.998. Std of Reward: 5.771. Training.
+2026-12-19 15:10:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1250000. Time Elapsed: 9955.149 s Mean Reward: 13.754. Std of Reward: 9.157. Training.
+2026-12-19 15:11:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1260000. Time Elapsed: 10030.433 s Mean Reward: 17.634. Std of Reward: 7.286. Training.
+2026-12-19 15:13:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1270000. Time Elapsed: 10151.643 s Mean Reward: 12.909. Std of Reward: 6.605. Training.
+2026-12-19 15:14:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1280000. Time Elapsed: 10233.767 s Mean Reward: 21.994. Std of Reward: 6.483. Training.
+2026-12-19 15:16:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1290000. Time Elapsed: 10330.709 s Mean Reward: 19.419. Std of Reward: 6.958. Training.
+2026-12-19 15:18:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1300000. Time Elapsed: 10435.790 s Mean Reward: 19.914. Std of Reward: 6.240. Training.
+2026-12-19 15:19:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1310000. Time Elapsed: 10533.336 s Mean Reward: 17.983. Std of Reward: 7.445. Training.
+2026-12-19 15:21:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1320000. Time Elapsed: 10650.840 s Mean Reward: 21.527. Std of Reward: 6.176. Training.
+2026-12-19 15:23:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1330000. Time Elapsed: 10763.665 s Mean Reward: 19.701. Std of Reward: 6.519. Training.
+2026-12-19 15:25:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1340000. Time Elapsed: 10882.571 s Mean Reward: 24.685. Std of Reward: 6.748. Training.
+2026-12-19 15:27:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1350000. Time Elapsed: 10989.697 s Mean Reward: 17.715. Std of Reward: 7.376. Training.
+2026-12-19 15:29:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1360000. Time Elapsed: 11105.524 s Mean Reward: 23.716. Std of Reward: 6.967. Training.
+2026-12-19 15:31:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1370000. Time Elapsed: 11221.300 s Mean Reward: 22.992. Std of Reward: 6.525. Training.
+2026-12-19 15:33:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1380000. Time Elapsed: 11334.035 s Mean Reward: 17.690. Std of Reward: 5.532. Training.
+2026-12-19 15:35:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1390000. Time Elapsed: 11450.175 s Mean Reward: 19.268. Std of Reward: 9.717. Training.
+2026-12-19 15:37:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1400000. Time Elapsed: 11555.467 s Mean Reward: 27.310. Std of Reward: 5.511. Training.
+2026-12-19 15:38:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1410000. Time Elapsed: 11650.577 s Mean Reward: 26.608. Std of Reward: 6.489. Training.
+2026-12-19 15:40:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1420000. Time Elapsed: 11759.651 s Mean Reward: 29.652. Std of Reward: 5.716. Training.
+2026-12-19 15:42:43 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1430000. Time Elapsed: 11898.936 s Mean Reward: 22.840. Std of Reward: 5.394. Training.
+2026-12-19 15:46:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1440000. Time Elapsed: 12129.342 s Mean Reward: 21.655. Std of Reward: 8.053. Training.
+2026-12-19 15:49:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1450000. Time Elapsed: 12334.547 s Mean Reward: 25.666. Std of Reward: 3.643. Training.
+2026-12-19 15:52:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1460000. Time Elapsed: 12490.983 s Mean Reward: 28.374. Std of Reward: 7.448. Training.
+2026-12-19 15:54:08 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1470000. Time Elapsed: 12583.422 s Mean Reward: 30.319. Std of Reward: 5.637. Training.
+2026-12-19 15:55:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1480000. Time Elapsed: 12662.123 s Mean Reward: 24.936. Std of Reward: 7.708. Training.
+2026-12-19 15:56:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1490000. Time Elapsed: 12746.397 s Mean Reward: 30.077. Std of Reward: 4.039. Training.
+2026-12-19 15:58:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1500000. Time Elapsed: 12825.876 s Mean Reward: 29.579. Std of Reward: 11.816. Training.
+2026-12-19 15:59:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1510000. Time Elapsed: 12905.992 s Mean Reward: 30.609. Std of Reward: 9.477. Training.
+2026-12-19 16:01:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1520000. Time Elapsed: 13007.621 s Mean Reward: 32.695. Std of Reward: 8.089. Training.
+2026-12-19 16:04:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1530000. Time Elapsed: 13214.056 s Mean Reward: 30.694. Std of Reward: 5.229. Training.
+2026-12-19 16:06:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1540000. Time Elapsed: 13297.366 s Mean Reward: 29.639. Std of Reward: 5.900. Training.
+2026-12-19 16:07:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1550000. Time Elapsed: 13379.675 s Mean Reward: 33.907. Std of Reward: 2.337. Training.
+2026-12-19 16:08:46 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1560000. Time Elapsed: 13461.988 s Mean Reward: 33.904. Std of Reward: 6.411. Training.
+2026-12-19 16:10:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1570000. Time Elapsed: 13544.658 s Mean Reward: 36.781. Std of Reward: 6.655. Training.
+2026-12-19 16:11:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1580000. Time Elapsed: 13627.948 s Mean Reward: 35.093. Std of Reward: 3.048. Training.
+2026-12-19 16:12:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1590000. Time Elapsed: 13709.268 s Mean Reward: 29.081. Std of Reward: 8.102. Training.
+2026-12-19 16:13:54 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 16:14:09 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 16:14:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1600000. Time Elapsed: 13787.744 s Mean Reward: 32.717. Std of Reward: 7.137. Training.
+2026-12-19 16:15:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1610000. Time Elapsed: 13869.843 s Mean Reward: 31.132. Std of Reward: 4.001. Training.
+2026-12-19 16:16:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1620000. Time Elapsed: 13953.537 s Mean Reward: 29.651. Std of Reward: 6.779. Training.
+2026-12-19 16:18:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1630000. Time Elapsed: 14037.867 s Mean Reward: 30.971. Std of Reward: 6.303. Training.
+2026-12-19 16:19:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1640000. Time Elapsed: 14122.544 s Mean Reward: 33.775. Std of Reward: 7.889. Training.
+2026-12-19 16:21:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1650000. Time Elapsed: 14205.297 s Mean Reward: 29.862. Std of Reward: 6.796. Training.
+2026-12-19 16:22:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1660000. Time Elapsed: 14289.027 s Mean Reward: 33.394. Std of Reward: 8.248. Training.
+2026-12-19 16:23:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1670000. Time Elapsed: 14371.266 s Mean Reward: 28.058. Std of Reward: 11.702. Training.
+2026-12-19 16:25:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1680000. Time Elapsed: 14454.058 s Mean Reward: 34.736. Std of Reward: 7.728. Training.
+2026-12-19 16:26:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1690000. Time Elapsed: 14535.600 s Mean Reward: 33.971. Std of Reward: 6.618. Training.
+2026-12-19 16:28:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1700000. Time Elapsed: 14618.346 s Mean Reward: 37.764. Std of Reward: 5.347. Training.
+2026-12-19 16:29:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1710000. Time Elapsed: 14700.833 s Mean Reward: 33.642. Std of Reward: 6.299. Training.
+2026-12-19 16:30:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1720000. Time Elapsed: 14784.021 s Mean Reward: 32.280. Std of Reward: 11.002. Training.
+2026-12-19 16:32:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1730000. Time Elapsed: 14864.854 s Mean Reward: 33.302. Std of Reward: 5.804. Training.
+2026-12-19 16:33:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1740000. Time Elapsed: 14947.292 s Mean Reward: 40.300. Std of Reward: 6.017. Training.
+2026-12-19 16:34:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1750000. Time Elapsed: 15028.651 s Mean Reward: 38.114. Std of Reward: 6.320. Training.
+2026-12-19 16:36:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1760000. Time Elapsed: 15110.407 s Mean Reward: 36.747. Std of Reward: 6.690. Training.
+2026-12-19 16:37:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1770000. Time Elapsed: 15190.536 s Mean Reward: 40.882. Std of Reward: 5.050. Training.
+2026-12-19 16:38:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1780000. Time Elapsed: 15272.523 s Mean Reward: 37.130. Std of Reward: 7.793. Training.
+2026-12-19 16:40:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1790000. Time Elapsed: 15353.816 s Mean Reward: 33.071. Std of Reward: 7.040. Training.
+2026-12-19 16:41:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1800000. Time Elapsed: 15435.870 s Mean Reward: 31.892. Std of Reward: 6.151. Training.
+2026-12-19 16:42:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1810000. Time Elapsed: 15515.060 s Mean Reward: 37.286. Std of Reward: 8.766. Training.
+2026-12-19 16:44:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1820000. Time Elapsed: 15597.849 s Mean Reward: 32.363. Std of Reward: 7.247. Training.
+2026-12-19 16:45:46 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1830000. Time Elapsed: 15681.833 s Mean Reward: 34.054. Std of Reward: 7.676. Training.
+2026-12-19 16:47:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1840000. Time Elapsed: 15762.770 s Mean Reward: 36.962. Std of Reward: 5.742. Training.
+2026-12-19 16:48:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1850000. Time Elapsed: 15844.007 s Mean Reward: 35.890. Std of Reward: 5.637. Training.
+2026-12-19 16:49:49 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1860000. Time Elapsed: 15924.488 s Mean Reward: 37.351. Std of Reward: 4.356. Training.
+2026-12-19 16:51:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1870000. Time Elapsed: 16005.269 s Mean Reward: 39.125. Std of Reward: 4.905. Training.
+2026-12-19 16:52:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1880000. Time Elapsed: 16085.868 s Mean Reward: 37.432. Std of Reward: 4.967. Training.
+2026-12-19 16:53:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1890000. Time Elapsed: 16166.293 s Mean Reward: 39.899. Std of Reward: 3.324. Training.
+2026-12-19 16:55:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1900000. Time Elapsed: 16247.755 s Mean Reward: 36.311. Std of Reward: 6.669. Training.
+2026-12-19 16:56:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1910000. Time Elapsed: 16331.660 s Mean Reward: 36.654. Std of Reward: 7.758. Training.
+2026-12-19 16:57:56 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1920000. Time Elapsed: 16412.065 s Mean Reward: 40.123. Std of Reward: 8.849. Training.
+2026-12-19 16:59:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1930000. Time Elapsed: 16489.565 s Mean Reward: 42.306. Std of Reward: 6.446. Training.
+2026-12-19 17:00:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1940000. Time Elapsed: 16570.725 s Mean Reward: 40.616. Std of Reward: 7.236. Training.
+2026-12-19 17:01:56 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1950000. Time Elapsed: 16651.765 s Mean Reward: 41.984. Std of Reward: 6.176. Training.
+2026-12-19 17:03:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1960000. Time Elapsed: 16730.885 s Mean Reward: 39.628. Std of Reward: 6.130. Training.
+2026-12-19 17:04:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1970000. Time Elapsed: 16808.091 s Mean Reward: 39.906. Std of Reward: 4.404. Training.
+2026-12-19 17:05:51 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1980000. Time Elapsed: 16886.512 s Mean Reward: 41.811. Std of Reward: 5.827. Training.
+2026-12-19 17:07:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 1990000. Time Elapsed: 16964.905 s Mean Reward: 39.603. Std of Reward: 6.266. Training.
+2026-12-19 17:08:13 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 17:08:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2000000. Time Elapsed: 17042.088 s Mean Reward: 41.209. Std of Reward: 5.728. Training.
+2026-12-19 17:08:28 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 17:09:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2010000. Time Elapsed: 17116.193 s Mean Reward: 40.987. Std of Reward: 6.902. Training.
+2026-12-19 17:11:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2020000. Time Elapsed: 17195.422 s Mean Reward: 40.102. Std of Reward: 7.835. Training.
+2026-12-19 17:12:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2030000. Time Elapsed: 17276.841 s Mean Reward: 38.311. Std of Reward: 5.655. Training.
+2026-12-19 17:13:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2040000. Time Elapsed: 17356.800 s Mean Reward: 39.433. Std of Reward: 5.129. Training.
+2026-12-19 17:14:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2050000. Time Elapsed: 17433.694 s Mean Reward: 42.700. Std of Reward: 5.451. Training.
+2026-12-19 17:16:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2060000. Time Elapsed: 17510.349 s Mean Reward: 38.064. Std of Reward: 6.466. Training.
+2026-12-19 17:17:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2070000. Time Elapsed: 17588.875 s Mean Reward: 36.054. Std of Reward: 14.151. Training.
+2026-12-19 17:18:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2080000. Time Elapsed: 17668.016 s Mean Reward: 35.609. Std of Reward: 9.343. Training.
+2026-12-19 17:20:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2090000. Time Elapsed: 17746.553 s Mean Reward: 40.110. Std of Reward: 3.803. Training.
+2026-12-19 17:21:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2100000. Time Elapsed: 17824.215 s Mean Reward: 41.162. Std of Reward: 7.168. Training.
+2026-12-19 17:22:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2110000. Time Elapsed: 17903.885 s Mean Reward: 38.750. Std of Reward: 5.178. Training.
+2026-12-19 17:24:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2120000. Time Elapsed: 17982.785 s Mean Reward: 39.605. Std of Reward: 6.428. Training.
+2026-12-19 17:25:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2130000. Time Elapsed: 18062.398 s Mean Reward: 40.343. Std of Reward: 4.239. Training.
+2026-12-19 17:26:46 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2140000. Time Elapsed: 18141.861 s Mean Reward: 42.102. Std of Reward: 4.067. Training.
+2026-12-19 17:28:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2150000. Time Elapsed: 18221.424 s Mean Reward: 40.390. Std of Reward: 7.668. Training.
+2026-12-19 17:29:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2160000. Time Elapsed: 18301.815 s Mean Reward: 36.282. Std of Reward: 8.663. Training.
+2026-12-19 17:30:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2170000. Time Elapsed: 18380.373 s Mean Reward: 39.470. Std of Reward: 4.844. Training.
+2026-12-19 17:32:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2180000. Time Elapsed: 18458.757 s Mean Reward: 39.684. Std of Reward: 7.015. Training.
+2026-12-19 17:33:23 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2190000. Time Elapsed: 18538.538 s Mean Reward: 38.239. Std of Reward: 9.328. Training.
+2026-12-19 17:34:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2200000. Time Elapsed: 18614.771 s Mean Reward: 38.050. Std of Reward: 6.739. Training.
+2026-12-19 17:35:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2210000. Time Elapsed: 18689.462 s Mean Reward: 38.900. Std of Reward: 9.547. Training.
+2026-12-19 17:37:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2220000. Time Elapsed: 18765.303 s Mean Reward: 41.260. Std of Reward: 5.781. Training.
+2026-12-19 17:38:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2230000. Time Elapsed: 18842.012 s Mean Reward: 40.346. Std of Reward: 6.678. Training.
+2026-12-19 17:39:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2240000. Time Elapsed: 18916.309 s Mean Reward: 37.755. Std of Reward: 7.588. Training.
+2026-12-19 17:40:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2250000. Time Elapsed: 18990.710 s Mean Reward: 44.278. Std of Reward: 2.337. Training.
+2026-12-19 17:42:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2260000. Time Elapsed: 19068.134 s Mean Reward: 44.445. Std of Reward: 5.142. Training.
+2026-12-19 17:43:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2270000. Time Elapsed: 19143.932 s Mean Reward: 38.939. Std of Reward: 6.935. Training.
+2026-12-19 17:44:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2280000. Time Elapsed: 19215.661 s Mean Reward: 43.492. Std of Reward: 5.598. Training.
+2026-12-19 17:45:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2290000. Time Elapsed: 19289.465 s Mean Reward: 43.009. Std of Reward: 4.129. Training.
+2026-12-19 17:47:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2300000. Time Elapsed: 19370.289 s Mean Reward: 38.281. Std of Reward: 6.867. Training.
+2026-12-19 17:48:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2310000. Time Elapsed: 19452.184 s Mean Reward: 44.586. Std of Reward: 4.048. Training.
+2026-12-19 17:49:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2320000. Time Elapsed: 19533.962 s Mean Reward: 40.491. Std of Reward: 5.692. Training.
+2026-12-19 17:51:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2330000. Time Elapsed: 19617.881 s Mean Reward: 39.593. Std of Reward: 9.226. Training.
+2026-12-19 17:55:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2340000. Time Elapsed: 19847.961 s Mean Reward: 40.811. Std of Reward: 5.800. Training.
+2026-12-19 17:59:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2350000. Time Elapsed: 20091.364 s Mean Reward: 40.063. Std of Reward: 7.712. Training.
+2026-12-19 18:03:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2360000. Time Elapsed: 20330.447 s Mean Reward: 38.569. Std of Reward: 7.322. Training.
+2026-12-19 18:07:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2370000. Time Elapsed: 20565.922 s Mean Reward: 40.220. Std of Reward: 4.647. Training.
+2026-12-19 18:11:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2380000. Time Elapsed: 20802.639 s Mean Reward: 41.587. Std of Reward: 2.887. Training.
+2026-12-19 18:15:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2390000. Time Elapsed: 21044.869 s Mean Reward: 44.645. Std of Reward: 4.656. Training.
+2026-12-19 18:18:38 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 18:19:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2400000. Time Elapsed: 21283.391 s Mean Reward: 39.387. Std of Reward: 5.057. Training.
+2026-12-19 18:19:26 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 18:23:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2410000. Time Elapsed: 21569.780 s Mean Reward: 37.281. Std of Reward: 7.396. Training.
+2026-12-19 18:27:49 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2420000. Time Elapsed: 21804.961 s Mean Reward: 41.236. Std of Reward: 4.291. Training.
+2026-12-19 18:31:43 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2430000. Time Elapsed: 22039.171 s Mean Reward: 37.777. Std of Reward: 12.344. Training.
+2026-12-19 18:34:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2440000. Time Elapsed: 22195.820 s Mean Reward: 40.986. Std of Reward: 4.384. Training.
+2026-12-19 18:35:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2450000. Time Elapsed: 22255.359 s Mean Reward: 40.199. Std of Reward: 5.108. Training.
+2026-12-19 18:36:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2460000. Time Elapsed: 22314.665 s Mean Reward: 34.796. Std of Reward: 13.035. Training.
+2026-12-19 18:37:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2470000. Time Elapsed: 22371.155 s Mean Reward: 39.659. Std of Reward: 5.785. Training.
+2026-12-19 18:38:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2480000. Time Elapsed: 22436.990 s Mean Reward: 39.329. Std of Reward: 3.567. Training.
+2026-12-19 18:39:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2490000. Time Elapsed: 22520.773 s Mean Reward: 44.075. Std of Reward: 5.859. Training.
+2026-12-19 18:41:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2500000. Time Elapsed: 22599.334 s Mean Reward: 41.872. Std of Reward: 3.591. Training.
+2026-12-19 18:42:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2510000. Time Elapsed: 22676.214 s Mean Reward: 42.644. Std of Reward: 5.279. Training.
+2026-12-19 18:43:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2520000. Time Elapsed: 22761.262 s Mean Reward: 38.208. Std of Reward: 7.358. Training.
+2026-12-19 18:45:08 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2530000. Time Elapsed: 22844.086 s Mean Reward: 43.946. Std of Reward: 6.173. Training.
+2026-12-19 18:46:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2540000. Time Elapsed: 22932.202 s Mean Reward: 41.426. Std of Reward: 6.610. Training.
+2026-12-19 18:47:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2550000. Time Elapsed: 23013.783 s Mean Reward: 41.032. Std of Reward: 5.590. Training.
+2026-12-19 18:49:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2560000. Time Elapsed: 23101.816 s Mean Reward: 39.762. Std of Reward: 8.804. Training.
+2026-12-19 18:51:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2570000. Time Elapsed: 23195.763 s Mean Reward: 42.947. Std of Reward: 4.496. Training.
+2026-12-19 18:52:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2580000. Time Elapsed: 23288.005 s Mean Reward: 39.666. Std of Reward: 2.301. Training.
+2026-12-19 18:53:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2590000. Time Elapsed: 23374.752 s Mean Reward: 41.717. Std of Reward: 6.389. Training.
+2026-12-19 18:55:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2600000. Time Elapsed: 23468.600 s Mean Reward: 37.264. Std of Reward: 6.555. Training.
+2026-12-19 18:57:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2610000. Time Elapsed: 23562.985 s Mean Reward: 43.891. Std of Reward: 3.843. Training.
+2026-12-19 18:58:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2620000. Time Elapsed: 23655.556 s Mean Reward: 40.644. Std of Reward: 9.003. Training.
+2026-12-19 18:59:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2630000. Time Elapsed: 23729.789 s Mean Reward: 43.413. Std of Reward: 3.832. Training.
+2026-12-19 19:01:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2640000. Time Elapsed: 23827.558 s Mean Reward: 38.657. Std of Reward: 10.028. Training.
+2026-12-19 19:02:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2650000. Time Elapsed: 23908.272 s Mean Reward: 41.368. Std of Reward: 5.068. Training.
+2026-12-19 19:04:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2660000. Time Elapsed: 24010.077 s Mean Reward: 41.265. Std of Reward: 7.103. Training.
+2026-12-19 19:06:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2670000. Time Elapsed: 24105.159 s Mean Reward: 39.992. Std of Reward: 8.290. Training.
+2026-12-19 19:07:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2680000. Time Elapsed: 24208.756 s Mean Reward: 37.721. Std of Reward: 9.588. Training.
+2026-12-19 19:09:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2690000. Time Elapsed: 24309.801 s Mean Reward: 43.546. Std of Reward: 2.759. Training.
+2026-12-19 19:11:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2700000. Time Elapsed: 24405.166 s Mean Reward: 38.069. Std of Reward: 7.806. Training.
+2026-12-19 19:12:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2710000. Time Elapsed: 24502.747 s Mean Reward: 42.362. Std of Reward: 5.991. Training.
+2026-12-19 19:14:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2720000. Time Elapsed: 24601.900 s Mean Reward: 42.694. Std of Reward: 4.346. Training.
+2026-12-19 19:16:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2730000. Time Elapsed: 24695.526 s Mean Reward: 40.673. Std of Reward: 6.725. Training.
+2026-12-19 19:17:23 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2740000. Time Elapsed: 24778.483 s Mean Reward: 42.595. Std of Reward: 5.079. Training.
+2026-12-19 19:19:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2750000. Time Elapsed: 24875.953 s Mean Reward: 42.538. Std of Reward: 4.963. Training.
+2026-12-19 19:20:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2760000. Time Elapsed: 24950.552 s Mean Reward: 42.219. Std of Reward: 7.101. Training.
+2026-12-19 19:21:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2770000. Time Elapsed: 25049.020 s Mean Reward: 40.657. Std of Reward: 9.331. Training.
+2026-12-19 19:23:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2780000. Time Elapsed: 25152.869 s Mean Reward: 42.802. Std of Reward: 6.606. Training.
+2026-12-19 19:25:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2790000. Time Elapsed: 25263.178 s Mean Reward: 40.000. Std of Reward: 7.802. Training.
+2026-12-19 19:27:11 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 19:27:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2800000. Time Elapsed: 25366.932 s Mean Reward: 39.781. Std of Reward: 4.618. Training.
+2026-12-19 19:27:18 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 19:28:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2810000. Time Elapsed: 25469.664 s Mean Reward: 40.431. Std of Reward: 12.623. Training.
+2026-12-19 19:30:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2820000. Time Elapsed: 25569.465 s Mean Reward: 46.090. Std of Reward: 4.012. Training.
+2026-12-19 19:32:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2830000. Time Elapsed: 25678.159 s Mean Reward: 38.327. Std of Reward: 6.009. Training.
+2026-12-19 19:34:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2840000. Time Elapsed: 25780.578 s Mean Reward: 39.778. Std of Reward: 6.219. Training.
+2026-12-19 19:35:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2850000. Time Elapsed: 25883.210 s Mean Reward: 38.656. Std of Reward: 11.165. Training.
+2026-12-19 19:37:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2860000. Time Elapsed: 25980.950 s Mean Reward: 37.125. Std of Reward: 10.533. Training.
+2026-12-19 19:38:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2870000. Time Elapsed: 26062.449 s Mean Reward: 42.312. Std of Reward: 9.908. Training.
+2026-12-19 19:39:56 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2880000. Time Elapsed: 26131.810 s Mean Reward: 42.583. Std of Reward: 6.248. Training.
+2026-12-19 19:41:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2890000. Time Elapsed: 26210.249 s Mean Reward: 41.537. Std of Reward: 3.879. Training.
+2026-12-19 19:42:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2900000. Time Elapsed: 26285.334 s Mean Reward: 43.494. Std of Reward: 5.904. Training.
+2026-12-19 19:43:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2910000. Time Elapsed: 26370.626 s Mean Reward: 36.562. Std of Reward: 8.128. Training.
+2026-12-19 19:45:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2920000. Time Elapsed: 26459.964 s Mean Reward: 41.077. Std of Reward: 7.793. Training.
+2026-12-19 19:46:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2930000. Time Elapsed: 26540.001 s Mean Reward: 42.513. Std of Reward: 7.650. Training.
+2026-12-19 19:48:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2940000. Time Elapsed: 26626.178 s Mean Reward: 43.245. Std of Reward: 5.600. Training.
+2026-12-19 19:49:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2950000. Time Elapsed: 26705.652 s Mean Reward: 44.415. Std of Reward: 4.935. Training.
+2026-12-19 19:50:49 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2960000. Time Elapsed: 26784.931 s Mean Reward: 44.136. Std of Reward: 3.042. Training.
+2026-12-19 19:52:08 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2970000. Time Elapsed: 26864.206 s Mean Reward: 44.078. Std of Reward: 3.032. Training.
+2026-12-19 19:53:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2980000. Time Elapsed: 26942.632 s Mean Reward: 42.275. Std of Reward: 3.323. Training.
+2026-12-19 19:54:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 2990000. Time Elapsed: 27020.609 s Mean Reward: 44.211. Std of Reward: 2.449. Training.
+2026-12-19 19:56:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3000000. Time Elapsed: 27098.791 s Mean Reward: 39.161. Std of Reward: 7.032. Training.
+2026-12-19 19:57:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3010000. Time Elapsed: 27177.261 s Mean Reward: 45.104. Std of Reward: 4.792. Training.
+2026-12-19 19:58:40 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3020000. Time Elapsed: 27256.368 s Mean Reward: 39.246. Std of Reward: 9.556. Training.
+2026-12-19 19:59:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3030000. Time Elapsed: 27328.995 s Mean Reward: 43.525. Std of Reward: 6.204. Training.
+2026-12-19 20:01:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3040000. Time Elapsed: 27417.605 s Mean Reward: 42.494. Std of Reward: 9.260. Training.
+2026-12-19 20:02:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3050000. Time Elapsed: 27495.199 s Mean Reward: 38.363. Std of Reward: 6.975. Training.
+2026-12-19 20:03:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3060000. Time Elapsed: 27574.602 s Mean Reward: 44.944. Std of Reward: 3.720. Training.
+2026-12-19 20:05:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3070000. Time Elapsed: 27655.352 s Mean Reward: 43.049. Std of Reward: 3.446. Training.
+2026-12-19 20:06:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3080000. Time Elapsed: 27738.161 s Mean Reward: 41.133. Std of Reward: 12.035. Training.
+2026-12-19 20:08:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3090000. Time Elapsed: 27817.937 s Mean Reward: 41.694. Std of Reward: 5.298. Training.
+2026-12-19 20:09:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3100000. Time Elapsed: 27887.957 s Mean Reward: 42.842. Std of Reward: 7.696. Training.
+2026-12-19 20:10:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3110000. Time Elapsed: 27966.262 s Mean Reward: 46.545. Std of Reward: 5.567. Training.
+2026-12-19 20:11:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3120000. Time Elapsed: 28043.449 s Mean Reward: 42.426. Std of Reward: 7.423. Training.
+2026-12-19 20:13:08 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3130000. Time Elapsed: 28123.648 s Mean Reward: 44.577. Std of Reward: 5.174. Training.
+2026-12-19 20:14:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3140000. Time Elapsed: 28199.729 s Mean Reward: 41.393. Std of Reward: 4.869. Training.
+2026-12-19 20:15:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3150000. Time Elapsed: 28277.697 s Mean Reward: 38.050. Std of Reward: 10.519. Training.
+2026-12-19 20:17:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3160000. Time Elapsed: 28367.701 s Mean Reward: 45.012. Std of Reward: 5.216. Training.
+2026-12-19 20:18:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3170000. Time Elapsed: 28445.191 s Mean Reward: 42.898. Std of Reward: 8.219. Training.
+2026-12-19 20:19:51 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3180000. Time Elapsed: 28526.955 s Mean Reward: 38.358. Std of Reward: 8.183. Training.
+2026-12-19 20:21:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3190000. Time Elapsed: 28601.009 s Mean Reward: 39.545. Std of Reward: 10.937. Training.
+2026-12-19 20:22:06 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 20:22:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3200000. Time Elapsed: 28673.942 s Mean Reward: 48.166. Std of Reward: 4.898. Training.
+2026-12-19 20:22:20 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 20:23:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3210000. Time Elapsed: 28748.931 s Mean Reward: 45.999. Std of Reward: 3.385. Training.
+2026-12-19 20:24:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3220000. Time Elapsed: 28828.411 s Mean Reward: 41.743. Std of Reward: 4.983. Training.
+2026-12-19 20:26:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3230000. Time Elapsed: 28905.507 s Mean Reward: 40.402. Std of Reward: 6.616. Training.
+2026-12-19 20:27:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3240000. Time Elapsed: 28981.848 s Mean Reward: 44.187. Std of Reward: 10.611. Training.
+2026-12-19 20:28:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3250000. Time Elapsed: 29056.533 s Mean Reward: 40.864. Std of Reward: 11.260. Training.
+2026-12-19 20:29:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3260000. Time Elapsed: 29131.233 s Mean Reward: 40.719. Std of Reward: 4.790. Training.
+2026-12-19 20:31:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3270000. Time Elapsed: 29208.939 s Mean Reward: 42.125. Std of Reward: 5.524. Training.
+2026-12-19 20:32:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3280000. Time Elapsed: 29285.782 s Mean Reward: 44.753. Std of Reward: 4.872. Training.
+2026-12-19 20:33:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3290000. Time Elapsed: 29362.821 s Mean Reward: 45.534. Std of Reward: 5.434. Training.
+2026-12-19 20:35:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3300000. Time Elapsed: 29441.599 s Mean Reward: 45.067. Std of Reward: 11.470. Training.
+2026-12-19 20:36:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3310000. Time Elapsed: 29519.602 s Mean Reward: 33.495. Std of Reward: 12.615. Training.
+2026-12-19 20:37:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3320000. Time Elapsed: 29595.212 s Mean Reward: 43.151. Std of Reward: 5.386. Training.
+2026-12-19 20:38:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3330000. Time Elapsed: 29670.643 s Mean Reward: 44.350. Std of Reward: 6.147. Training.
+2026-12-19 20:40:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3340000. Time Elapsed: 29747.387 s Mean Reward: 45.036. Std of Reward: 3.174. Training.
+2026-12-19 20:41:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3350000. Time Elapsed: 29825.918 s Mean Reward: 41.998. Std of Reward: 8.720. Training.
+2026-12-19 20:42:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3360000. Time Elapsed: 29902.556 s Mean Reward: 41.599. Std of Reward: 14.336. Training.
+2026-12-19 20:44:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3370000. Time Elapsed: 29981.493 s Mean Reward: 44.886. Std of Reward: 9.659. Training.
+2026-12-19 20:45:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3380000. Time Elapsed: 30059.609 s Mean Reward: 47.407. Std of Reward: 2.409. Training.
+2026-12-19 20:46:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3390000. Time Elapsed: 30140.699 s Mean Reward: 46.317. Std of Reward: 4.555. Training.
+2026-12-19 20:48:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3400000. Time Elapsed: 30218.953 s Mean Reward: 43.415. Std of Reward: 11.059. Training.
+2026-12-19 20:49:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3410000. Time Elapsed: 30293.322 s Mean Reward: 45.775. Std of Reward: 4.778. Training.
+2026-12-19 20:50:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3420000. Time Elapsed: 30368.267 s Mean Reward: 43.172. Std of Reward: 9.888. Training.
+2026-12-19 20:51:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3430000. Time Elapsed: 30443.434 s Mean Reward: 47.876. Std of Reward: 4.813. Training.
+2026-12-19 20:53:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3440000. Time Elapsed: 30520.379 s Mean Reward: 45.129. Std of Reward: 7.466. Training.
+2026-12-19 20:54:23 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3450000. Time Elapsed: 30599.153 s Mean Reward: 44.119. Std of Reward: 10.312. Training.
+2026-12-19 20:55:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3460000. Time Elapsed: 30677.629 s Mean Reward: 48.006. Std of Reward: 3.318. Training.
+2026-12-19 20:57:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3470000. Time Elapsed: 30758.885 s Mean Reward: 40.274. Std of Reward: 15.503. Training.
+2026-12-19 20:59:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3480000. Time Elapsed: 30880.263 s Mean Reward: 46.026. Std of Reward: 3.954. Training.
+2026-12-19 21:00:16 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3490000. Time Elapsed: 30951.636 s Mean Reward: 47.152. Std of Reward: 5.087. Training.
+2026-12-19 21:01:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3500000. Time Elapsed: 31031.235 s Mean Reward: 51.706. Std of Reward: 2.967. Training.
+2026-12-19 21:02:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3510000. Time Elapsed: 31089.974 s Mean Reward: 45.364. Std of Reward: 8.086. Training.
+2026-12-19 21:03:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3520000. Time Elapsed: 31168.781 s Mean Reward: 48.276. Std of Reward: 4.416. Training.
+2026-12-19 21:05:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3530000. Time Elapsed: 31239.459 s Mean Reward: 47.435. Std of Reward: 1.955. Training.
+2026-12-19 21:06:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3540000. Time Elapsed: 31310.440 s Mean Reward: 45.069. Std of Reward: 4.268. Training.
+2026-12-19 21:07:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3550000. Time Elapsed: 31381.907 s Mean Reward: 45.748. Std of Reward: 5.266. Training.
+2026-12-19 21:08:51 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3560000. Time Elapsed: 31467.293 s Mean Reward: 47.873. Std of Reward: 3.395. Training.
+2026-12-19 21:10:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3570000. Time Elapsed: 31538.592 s Mean Reward: 48.570. Std of Reward: 3.871. Training.
+2026-12-19 21:11:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3580000. Time Elapsed: 31616.477 s Mean Reward: 45.404. Std of Reward: 8.196. Training.
+2026-12-19 21:12:32 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3590000. Time Elapsed: 31688.271 s Mean Reward: 47.464. Std of Reward: 5.452. Training.
+2026-12-19 21:14:02 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 21:14:16 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 21:14:16 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3600000. Time Elapsed: 31792.312 s Mean Reward: 47.895. Std of Reward: 4.773. Training.
+2026-12-19 21:15:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3610000. Time Elapsed: 31857.112 s Mean Reward: 47.303. Std of Reward: 5.359. Training.
+2026-12-19 21:16:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3620000. Time Elapsed: 31929.155 s Mean Reward: 48.010. Std of Reward: 5.503. Training.
+2026-12-19 21:18:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3630000. Time Elapsed: 32015.718 s Mean Reward: 45.749. Std of Reward: 8.209. Training.
+2026-12-19 21:19:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3640000. Time Elapsed: 32087.303 s Mean Reward: 46.672. Std of Reward: 9.419. Training.
+2026-12-19 21:20:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3650000. Time Elapsed: 32183.628 s Mean Reward: 46.701. Std of Reward: 8.813. Training.
+2026-12-19 21:22:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3660000. Time Elapsed: 32257.832 s Mean Reward: 45.329. Std of Reward: 10.854. Training.
+2026-12-19 21:23:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3670000. Time Elapsed: 32347.061 s Mean Reward: 43.595. Std of Reward: 10.783. Training.
+2026-12-19 21:24:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3680000. Time Elapsed: 32419.886 s Mean Reward: 47.886. Std of Reward: 4.285. Training.
+2026-12-19 21:26:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3690000. Time Elapsed: 32498.410 s Mean Reward: 50.624. Std of Reward: 4.462. Training.
+2026-12-19 21:27:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3700000. Time Elapsed: 32570.171 s Mean Reward: 47.014. Std of Reward: 12.694. Training.
+2026-12-19 21:28:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3710000. Time Elapsed: 32644.017 s Mean Reward: 44.693. Std of Reward: 12.017. Training.
+2026-12-19 21:29:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3720000. Time Elapsed: 32717.563 s Mean Reward: 45.495. Std of Reward: 7.498. Training.
+2026-12-19 21:30:55 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3730000. Time Elapsed: 32791.338 s Mean Reward: 47.772. Std of Reward: 4.562. Training.
+2026-12-19 21:32:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3740000. Time Elapsed: 32867.215 s Mean Reward: 45.220. Std of Reward: 13.262. Training.
+2026-12-19 21:33:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3750000. Time Elapsed: 32946.770 s Mean Reward: 42.529. Std of Reward: 3.612. Training.
+2026-12-19 21:34:46 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3760000. Time Elapsed: 33022.292 s Mean Reward: 49.842. Std of Reward: 2.777. Training.
+2026-12-19 21:36:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3770000. Time Elapsed: 33098.148 s Mean Reward: 50.482. Std of Reward: 4.388. Training.
+2026-12-19 21:37:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3780000. Time Elapsed: 33176.560 s Mean Reward: 48.774. Std of Reward: 7.436. Training.
+2026-12-19 21:38:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3790000. Time Elapsed: 33252.422 s Mean Reward: 50.183. Std of Reward: 3.093. Training.
+2026-12-19 21:39:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3800000. Time Elapsed: 33327.481 s Mean Reward: 46.058. Std of Reward: 6.313. Training.
+2026-12-19 21:41:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3810000. Time Elapsed: 33401.549 s Mean Reward: 47.622. Std of Reward: 5.632. Training.
+2026-12-19 21:42:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3820000. Time Elapsed: 33476.193 s Mean Reward: 49.669. Std of Reward: 3.714. Training.
+2026-12-19 21:43:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3830000. Time Elapsed: 33552.385 s Mean Reward: 39.411. Std of Reward: 15.456. Training.
+2026-12-19 21:44:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3840000. Time Elapsed: 33630.077 s Mean Reward: 48.214. Std of Reward: 6.762. Training.
+2026-12-19 21:46:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3850000. Time Elapsed: 33709.453 s Mean Reward: 47.607. Std of Reward: 6.697. Training.
+2026-12-19 21:47:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3860000. Time Elapsed: 33788.525 s Mean Reward: 49.199. Std of Reward: 4.006. Training.
+2026-12-19 21:48:52 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3870000. Time Elapsed: 33867.840 s Mean Reward: 48.919. Std of Reward: 8.625. Training.
+2026-12-19 21:50:09 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3880000. Time Elapsed: 33944.436 s Mean Reward: 47.949. Std of Reward: 4.157. Training.
+2026-12-19 21:51:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3890000. Time Elapsed: 34023.301 s Mean Reward: 44.697. Std of Reward: 8.052. Training.
+2026-12-19 21:52:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3900000. Time Elapsed: 34102.880 s Mean Reward: 49.196. Std of Reward: 4.795. Training.
+2026-12-19 21:54:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3910000. Time Elapsed: 34182.711 s Mean Reward: 45.900. Std of Reward: 9.673. Training.
+2026-12-19 21:55:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3920000. Time Elapsed: 34273.616 s Mean Reward: 46.485. Std of Reward: 5.993. Training.
+2026-12-19 21:57:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3930000. Time Elapsed: 34356.164 s Mean Reward: 47.095. Std of Reward: 3.080. Training.
+2026-12-19 21:58:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3940000. Time Elapsed: 34434.127 s Mean Reward: 46.515. Std of Reward: 7.259. Training.
+2026-12-19 21:59:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3950000. Time Elapsed: 34515.384 s Mean Reward: 47.417. Std of Reward: 3.749. Training.
+2026-12-19 22:00:59 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3960000. Time Elapsed: 34594.774 s Mean Reward: 47.222. Std of Reward: 4.504. Training.
+2026-12-19 22:02:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3970000. Time Elapsed: 34675.008 s Mean Reward: 47.110. Std of Reward: 4.916. Training.
+2026-12-19 22:03:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3980000. Time Elapsed: 34753.190 s Mean Reward: 48.503. Std of Reward: 7.435. Training.
+2026-12-19 22:04:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 3990000. Time Elapsed: 34833.264 s Mean Reward: 48.973. Std of Reward: 7.085. Training.
+2026-12-19 22:05:58 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 22:06:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4000000. Time Elapsed: 34906.006 s Mean Reward: 48.988. Std of Reward: 2.886. Training.
+2026-12-19 22:06:12 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 22:07:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4010000. Time Elapsed: 34986.896 s Mean Reward: 45.032. Std of Reward: 7.830. Training.
+2026-12-19 22:08:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4020000. Time Elapsed: 35065.870 s Mean Reward: 47.171. Std of Reward: 7.048. Training.
+2026-12-19 22:10:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4030000. Time Elapsed: 35174.561 s Mean Reward: 49.313. Std of Reward: 5.489. Training.
+2026-12-19 22:12:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4040000. Time Elapsed: 35272.414 s Mean Reward: 49.058. Std of Reward: 6.060. Training.
+2026-12-19 22:13:29 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4050000. Time Elapsed: 35344.790 s Mean Reward: 50.550. Std of Reward: 6.586. Training.
+2026-12-19 22:14:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4060000. Time Elapsed: 35418.321 s Mean Reward: 51.508. Std of Reward: 4.548. Training.
+2026-12-19 22:18:08 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4070000. Time Elapsed: 35624.402 s Mean Reward: 48.861. Std of Reward: 3.047. Training.
+2026-12-19 22:22:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4080000. Time Elapsed: 35900.624 s Mean Reward: 49.608. Std of Reward: 6.223. Training.
+2026-12-19 22:27:50 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4090000. Time Elapsed: 36205.638 s Mean Reward: 51.249. Std of Reward: 4.411. Training.
+2026-12-19 22:33:45 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4100000. Time Elapsed: 36561.408 s Mean Reward: 47.687. Std of Reward: 7.518. Training.
+2026-12-19 22:39:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4110000. Time Elapsed: 36904.240 s Mean Reward: 51.811. Std of Reward: 2.790. Training.
+2026-12-19 22:44:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4120000. Time Elapsed: 37228.618 s Mean Reward: 51.185. Std of Reward: 3.252. Training.
+2026-12-19 22:50:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4130000. Time Elapsed: 37562.402 s Mean Reward: 53.900. Std of Reward: 3.907. Training.
+2026-12-19 22:56:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4140000. Time Elapsed: 37899.570 s Mean Reward: 51.828. Std of Reward: 3.644. Training.
+2026-12-19 23:01:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4150000. Time Elapsed: 38208.355 s Mean Reward: 48.034. Std of Reward: 6.035. Training.
+2026-12-19 23:04:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4160000. Time Elapsed: 38404.193 s Mean Reward: 47.906. Std of Reward: 5.783. Training.
+2026-12-19 23:07:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4170000. Time Elapsed: 38579.619 s Mean Reward: 50.221. Std of Reward: 6.060. Training.
+2026-12-19 23:10:06 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4180000. Time Elapsed: 38741.633 s Mean Reward: 50.053. Std of Reward: 3.625. Training.
+2026-12-19 23:11:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4190000. Time Elapsed: 38821.299 s Mean Reward: 46.635. Std of Reward: 5.700. Training.
+2026-12-19 23:12:53 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4200000. Time Elapsed: 38909.349 s Mean Reward: 46.511. Std of Reward: 6.883. Training.
+2026-12-19 23:13:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4210000. Time Elapsed: 38964.405 s Mean Reward: 47.908. Std of Reward: 6.266. Training.
+2026-12-19 23:15:31 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4220000. Time Elapsed: 39067.200 s Mean Reward: 47.798. Std of Reward: 7.871. Training.
+2026-12-19 23:17:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4230000. Time Elapsed: 39158.573 s Mean Reward: 48.782. Std of Reward: 5.035. Training.
+2026-12-19 23:18:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4240000. Time Elapsed: 39244.051 s Mean Reward: 49.130. Std of Reward: 4.824. Training.
+2026-12-19 23:19:33 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4250000. Time Elapsed: 39309.118 s Mean Reward: 50.689. Std of Reward: 7.670. Training.
+2026-12-19 23:21:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4260000. Time Elapsed: 39400.916 s Mean Reward: 43.783. Std of Reward: 9.810. Training.
+2026-12-19 23:22:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4270000. Time Elapsed: 39485.917 s Mean Reward: 43.687. Std of Reward: 12.303. Training.
+2026-12-19 23:23:57 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4280000. Time Elapsed: 39573.186 s Mean Reward: 47.103. Std of Reward: 8.582. Training.
+2026-12-19 23:25:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4290000. Time Elapsed: 39645.663 s Mean Reward: 48.617. Std of Reward: 7.887. Training.
+2026-12-19 23:26:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4300000. Time Elapsed: 39738.375 s Mean Reward: 52.092. Std of Reward: 5.677. Training.
+2026-12-19 23:27:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4310000. Time Elapsed: 39803.012 s Mean Reward: 49.903. Std of Reward: 5.153. Training.
+2026-12-19 23:29:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4320000. Time Elapsed: 39886.658 s Mean Reward: 50.270. Std of Reward: 4.013. Training.
+2026-12-19 23:30:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4330000. Time Elapsed: 39969.792 s Mean Reward: 49.981. Std of Reward: 3.760. Training.
+2026-12-19 23:31:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4340000. Time Elapsed: 40049.617 s Mean Reward: 48.059. Std of Reward: 3.094. Training.
+2026-12-19 23:34:16 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4350000. Time Elapsed: 40191.723 s Mean Reward: 50.203. Std of Reward: 4.108. Training.
+2026-12-19 23:36:43 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4360000. Time Elapsed: 40338.433 s Mean Reward: 49.883. Std of Reward: 5.345. Training.
+2026-12-19 23:38:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4370000. Time Elapsed: 40462.670 s Mean Reward: 49.781. Std of Reward: 7.420. Training.
+2026-12-19 23:40:42 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4380000. Time Elapsed: 40578.210 s Mean Reward: 49.997. Std of Reward: 4.496. Training.
+2026-12-19 23:42:35 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4390000. Time Elapsed: 40690.593 s Mean Reward: 50.355. Std of Reward: 4.954. Training.
+2026-12-19 23:44:07 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-19 23:44:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4400000. Time Elapsed: 40804.239 s Mean Reward: 48.659. Std of Reward: 3.641. Training.
+2026-12-19 23:44:31 INFO [trainer_controller.py:112] Saved Model
+2026-12-19 23:46:18 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4410000. Time Elapsed: 40913.583 s Mean Reward: 48.534. Std of Reward: 3.492. Training.
+2026-12-19 23:48:03 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4420000. Time Elapsed: 41018.829 s Mean Reward: 50.590. Std of Reward: 5.004. Training.
+2026-12-19 23:50:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4430000. Time Elapsed: 41160.083 s Mean Reward: 47.287. Std of Reward: 7.147. Training.
+2026-12-19 23:52:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4440000. Time Elapsed: 41272.876 s Mean Reward: 48.486. Std of Reward: 4.682. Training.
+2026-12-19 23:54:11 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4450000. Time Elapsed: 41386.608 s Mean Reward: 49.522. Std of Reward: 4.347. Training.
+2026-12-19 23:56:38 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4460000. Time Elapsed: 41534.207 s Mean Reward: 46.511. Std of Reward: 4.667. Training.
+2026-12-20 00:00:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4470000. Time Elapsed: 41761.042 s Mean Reward: 45.418. Std of Reward: 3.629. Training.
+2026-12-20 00:02:44 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4480000. Time Elapsed: 41900.052 s Mean Reward: 47.477. Std of Reward: 8.416. Training.
+2026-12-20 00:06:22 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4490000. Time Elapsed: 42117.857 s Mean Reward: 52.103. Std of Reward: 4.818. Training.
+2026-12-20 00:08:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4500000. Time Elapsed: 42245.603 s Mean Reward: 48.334. Std of Reward: 4.704. Training.
+2026-12-20 00:09:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4510000. Time Elapsed: 42333.881 s Mean Reward: 49.871. Std of Reward: 3.714. Training.
+2026-12-20 00:11:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4520000. Time Elapsed: 42407.498 s Mean Reward: 50.731. Std of Reward: 5.005. Training.
+2026-12-20 00:12:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4530000. Time Elapsed: 42484.391 s Mean Reward: 50.356. Std of Reward: 4.286. Training.
+2026-12-20 00:14:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4540000. Time Elapsed: 42587.857 s Mean Reward: 40.628. Std of Reward: 15.941. Training.
+2026-12-20 00:16:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4550000. Time Elapsed: 42700.583 s Mean Reward: 50.470. Std of Reward: 5.313. Training.
+2026-12-20 00:17:48 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4560000. Time Elapsed: 42804.340 s Mean Reward: 50.429. Std of Reward: 4.322. Training.
+2026-12-20 00:19:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4570000. Time Elapsed: 42916.940 s Mean Reward: 48.114. Std of Reward: 2.598. Training.
+2026-12-20 00:21:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4580000. Time Elapsed: 43026.108 s Mean Reward: 46.504. Std of Reward: 6.853. Training.
+2026-12-20 00:23:24 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4590000. Time Elapsed: 43139.978 s Mean Reward: 51.257. Std of Reward: 3.919. Training.
+2026-12-20 00:25:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4600000. Time Elapsed: 43256.146 s Mean Reward: 50.050. Std of Reward: 4.260. Training.
+2026-12-20 00:27:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4610000. Time Elapsed: 43373.074 s Mean Reward: 50.813. Std of Reward: 5.390. Training.
+2026-12-20 00:29:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4620000. Time Elapsed: 43492.515 s Mean Reward: 53.645. Std of Reward: 2.873. Training.
+2026-12-20 00:31:17 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4630000. Time Elapsed: 43612.532 s Mean Reward: 51.704. Std of Reward: 6.050. Training.
+2026-12-20 00:33:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4640000. Time Elapsed: 43730.775 s Mean Reward: 48.080. Std of Reward: 5.542. Training.
+2026-12-20 00:35:13 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4650000. Time Elapsed: 43849.233 s Mean Reward: 51.376. Std of Reward: 4.201. Training.
+2026-12-20 00:37:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4660000. Time Elapsed: 43975.246 s Mean Reward: 47.237. Std of Reward: 6.967. Training.
+2026-12-20 00:39:28 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4670000. Time Elapsed: 44104.181 s Mean Reward: 47.207. Std of Reward: 9.378. Training.
+2026-12-20 00:41:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4680000. Time Elapsed: 44222.488 s Mean Reward: 50.174. Std of Reward: 2.934. Training.
+2026-12-20 00:43:26 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4690000. Time Elapsed: 44341.834 s Mean Reward: 50.519. Std of Reward: 2.592. Training.
+2026-12-20 00:45:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4700000. Time Elapsed: 44456.734 s Mean Reward: 50.469. Std of Reward: 4.901. Training.
+2026-12-20 00:47:21 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4710000. Time Elapsed: 44576.512 s Mean Reward: 45.053. Std of Reward: 12.187. Training.
+2026-12-20 00:49:19 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4720000. Time Elapsed: 44695.003 s Mean Reward: 48.996. Std of Reward: 4.950. Training.
+2026-12-20 00:51:16 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4730000. Time Elapsed: 44812.248 s Mean Reward: 47.956. Std of Reward: 8.169. Training.
+2026-12-20 00:53:14 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4740000. Time Elapsed: 44929.622 s Mean Reward: 50.138. Std of Reward: 5.644. Training.
+2026-12-20 00:55:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4750000. Time Elapsed: 45045.663 s Mean Reward: 46.911. Std of Reward: 10.010. Training.
+2026-12-20 00:57:05 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4760000. Time Elapsed: 45160.649 s Mean Reward: 47.766. Std of Reward: 7.969. Training.
+2026-12-20 00:59:02 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4770000. Time Elapsed: 45278.059 s Mean Reward: 52.446. Std of Reward: 2.895. Training.
+2026-12-20 01:00:58 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4780000. Time Elapsed: 45393.559 s Mean Reward: 50.946. Std of Reward: 5.651. Training.
+2026-12-20 01:02:54 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4790000. Time Elapsed: 45509.481 s Mean Reward: 52.554. Std of Reward: 6.568. Training.
+2026-12-20 01:04:51 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-20 01:04:51 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4800000. Time Elapsed: 45627.243 s Mean Reward: 48.796. Std of Reward: 7.077. Training.
+2026-12-20 01:04:58 INFO [trainer_controller.py:112] Saved Model
+2026-12-20 01:06:41 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4810000. Time Elapsed: 45736.504 s Mean Reward: 50.633. Std of Reward: 3.792. Training.
+2026-12-20 01:08:30 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4820000. Time Elapsed: 45845.605 s Mean Reward: 48.672. Std of Reward: 3.627. Training.
+2026-12-20 01:10:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4830000. Time Elapsed: 45956.353 s Mean Reward: 50.144. Std of Reward: 2.349. Training.
+2026-12-20 01:12:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4840000. Time Elapsed: 46065.741 s Mean Reward: 48.437. Std of Reward: 7.561. Training.
+2026-12-20 01:14:01 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4850000. Time Elapsed: 46177.268 s Mean Reward: 47.392. Std of Reward: 9.522. Training.
+2026-12-20 01:15:37 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4860000. Time Elapsed: 46273.233 s Mean Reward: 53.977. Std of Reward: 3.922. Training.
+2026-12-20 01:17:00 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4870000. Time Elapsed: 46355.903 s Mean Reward: 52.404. Std of Reward: 9.889. Training.
+2026-12-20 01:18:15 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4880000. Time Elapsed: 46431.307 s Mean Reward: 51.132. Std of Reward: 4.462. Training.
+2026-12-20 01:19:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4890000. Time Elapsed: 46522.431 s Mean Reward: 45.519. Std of Reward: 10.140. Training.
+2026-12-20 01:21:07 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4900000. Time Elapsed: 46603.077 s Mean Reward: 49.272. Std of Reward: 7.079. Training.
+2026-12-20 01:22:27 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4910000. Time Elapsed: 46683.158 s Mean Reward: 48.206. Std of Reward: 5.999. Training.
+2026-12-20 01:23:47 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4920000. Time Elapsed: 46763.269 s Mean Reward: 52.263. Std of Reward: 5.324. Training.
+2026-12-20 01:25:10 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4930000. Time Elapsed: 46845.615 s Mean Reward: 51.842. Std of Reward: 6.259. Training.
+2026-12-20 01:28:12 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4940000. Time Elapsed: 47027.995 s Mean Reward: 53.922. Std of Reward: 3.778. Training.
+2026-12-20 01:32:39 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4950000. Time Elapsed: 47294.984 s Mean Reward: 50.097. Std of Reward: 2.934. Training.
+2026-12-20 01:35:34 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4960000. Time Elapsed: 47469.780 s Mean Reward: 50.697. Std of Reward: 3.740. Training.
+2026-12-20 01:37:04 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4970000. Time Elapsed: 47560.308 s Mean Reward: 48.748. Std of Reward: 8.997. Training.
+2026-12-20 01:38:20 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4980000. Time Elapsed: 47635.703 s Mean Reward: 50.965. Std of Reward: 3.246. Training.
+2026-12-20 01:39:25 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 4990000. Time Elapsed: 47700.693 s Mean Reward: 46.429. Std of Reward: 6.098. Training.
+2026-12-20 01:40:36 INFO [stats.py:111] sac_baseline_s2_Hummingbird: Step: 5000000. Time Elapsed: 47772.408 s Mean Reward: 50.968. Std of Reward: 3.722. Training.
+2026-12-20 01:40:38 INFO [trainer.py:141] Saving Experience Replay Buffer to ./models/sac_baseline_s2/Hummingbird\last_replay_buffer.hdf5
+2026-12-20 01:40:38 INFO [trainer_controller.py:112] Saved Model
+2026-12-20 01:40:38 INFO [model_serialization.py:221] List of nodes to export for brain :Hummingbird?team=0
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	is_continuous_control
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	version_number
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	memory_size
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	action_output_shape
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	action
+2026-12-20 01:40:38 INFO [model_serialization.py:223] 	action_probs
+2026-12-20 01:40:38 INFO [model_serialization.py:76] Exported ./models/sac_baseline_s2/Hummingbird.nn file
+
+
+	Unity Technologies
+
+ Version information:
+  ml-agents: 0.16.1,
+  ml-agents-envs: 0.16.1,
+  Communicator API: 1.0.0,
+  TensorFlow: 2.11.0
+Converting ./models/sac_baseline_s2/Hummingbird/frozen_graph_def.pb to ./models/sac_baseline_s2/Hummingbird.nn
+IGNORED: Shape unknown layer
+GLOBALS: 'is_continuous_control', 'version_number', 'memory_size', 'action_output_shape'
+IN: 'vector_observation': [-1, 1, 1, 46] => 'policy/main_graph_0/hidden_0/BiasAdd'
+OUT: 'action', 'action_probs'
+DONE: wrote ./models/sac_baseline_s2/Hummingbird.nn file.
+=== finished rc=0 2026-12-20 01:40:39

@@ -1,0 +1,11 @@
+PPO vs SAC baseline (Condition 1 vs Condition 4), extrinsic reward only, 5M steps - SAC seeds 1 and 2
+
+                               PPO (seeds 1 / 2 / 3)                SAC (seeds 1 / 2)       
+Mean reward, last 500k steps   38.54 +/- 1.56                       44.68 +/- 7.04          
+Per-seed last-500k mean        39.97 / 36.89 / 38.77                39.70 / 49.66           
+Reward reached 10 at step      740,000 / 1,740,000 / 1,390,000      3,290,000 / 1,050,000   
+Reward reached 30 at step      1,080,000 / 2,110,000 / 1,740,000    3,680,000 / 1,470,000   
+Max reward (per 10k)           50.78 / 46.72 / 48.31                47.69 / 53.98           
+Training time (h)              5.20 / 8.39 / 10.25                  13.57 / 13.27           
+
+Note: SAC seed 3 is still needed before a final conclusion.
