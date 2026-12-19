@@ -1,0 +1,28 @@
+SAC baseline (Condition 4), run sac_baseline_s1, seed 1
+Config: config/sac_baseline.yaml (batch 256, buffer 500000, hidden 2x256, lr 3e-4, init_entcoef 0.5, tau 0.005, steps_per_update 10, time_horizon 128, gamma 0.99, max_steps 5e6, extrinsic only, save_replay_buffer true)
+Environment: Training.unity in Unity Editor (8 FloatingIslands), mlagents 0.16.1, TensorFlow 2.11.0, Python 3.7.9
+Trained in 2 parts:
+  Part 1: 2026-12-18 18:45 - 2026-12-19 05:44, steps 0 - 3,599,168 (37781 s). Stopped when the laptop restarted at 05:48.
+  Part 2: 2026-12-19 07:25 - 10:29, steps 3,599,168 - 5,000,000 (11056 s), resumed from the checkpoint with the saved replay buffer.
+  Steps 3,600,000-3,770,000 of part 1 were lost with the restart and trained again in part 2 (about 1,770 s not counted).
+Total training time: 48838 s = 13.57 h (excluding the pause)
+Average speed: 97.9 s per 10k steps (median 88.6 s)
+First non-zero mean reward at step 660000; >=10 at 3290000; >=30 at 3680000
+Max mean reward (per 10k summary): 47.688 at step 4820000
+Mean reward over last 500k steps: 39.70 (std across summaries 3.11)
+Exported model: models/sac_baseline_s1/Hummingbird.nn
+
+Checkpoints:
+    10000        80 s  reward   0.000  (std 0.000)
+   100000       930 s  reward  -7.980  (std 6.929)
+   250000      2104 s  reward  -1.889  (std 1.853)
+   500000      3401 s  reward   0.000  (std 0.000)
+  1000000     10738 s  reward  -0.533  (std 1.103)
+  1500000     17406 s  reward  -0.875  (std 1.139)
+  2000000     21318 s  reward  -0.733  (std 1.662)
+  2500000     26648 s  reward   0.000  (std 0.000)
+  3000000     32062 s  reward   2.685  (std 5.985)
+  3500000     36845 s  reward  19.041  (std 7.256)
+  4000000     40202 s  reward  39.314  (std 5.098)
+  4500000     44162 s  reward  44.145  (std 4.475)
+  5000000     48838 s  reward  41.508  (std 6.777)
