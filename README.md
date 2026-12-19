@@ -163,7 +163,7 @@ SAC needed about 2 million more steps than PPO before it started collecting nect
 | :--- | :--- | :---: |
 | FN-01 | Project initialization, development environment & version control | ✅ Done |
 | FN-02 | Hummingbirds 3D flight arena & flower setup | ✅ Done |
-| FN-03 | Agent observations, continuous actions & keyboard testing | 🟡 In progress |
+| FN-03 | Agent observations, continuous actions & keyboard testing | ✅ Done |
 | FN-04 | Python bridge connection & first PPO baseline training run (PPO baseline **38.54 ± 1.56** over 3 seeds) | ✅ Done |
 | FN-05 | SAC baseline & side-by-side comparison (SAC seed 1 done: **39.70**; seeds 2–3 next) | 🟡 In progress |
 | FN-06 | Intrinsic Curiosity Module (ICM) integration & tuning | ⏳ Planned |
